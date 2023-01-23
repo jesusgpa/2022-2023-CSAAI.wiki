@@ -1,7 +1,7 @@
 # Sesión Laboratorio 1: Práctica 0
 
 * **Tiempo**: 2h
-* **Fecha**: Jueves, 31 de Enero de 2023
+* **Fecha**: Jueves, 26 de Enero de 2023
 * **Objetivos de la sesión**:
   * Puesta en marcha del repositorio de Github
   * Instalación de VSCode
