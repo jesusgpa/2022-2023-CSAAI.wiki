@@ -1,7 +1,7 @@
 # Sesión 1: Introducción a las tecnologías web
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Martes, 26-Enero-2022 
+* **Fecha**: Martes, 31-Enero-2023 
 * **Objetivos de la sesión**:
   * Conocer los orígenes de internet y su evolución
   * Primer contacto con los elementos relacionados con la web
@@ -71,18 +71,20 @@ Algunos **hitos importante** que han llevado a la web actual
 * **2008**: Github
 * **2010**: Instagram, RISC-V (Procesador abierto)
 * **2011**: Gitlab
-* **2015**: FPGAs Libres (Opinión personal: Algo que a medio largo plaza tendrá un impacto muy grande en la tecnología)
+* **2015**: FPGAs Libres (Obijuan: Algo que a medio largo plaza tendrá un impacto muy grande en la tecnología)
 * **2018**: TikTok
 
 ## La Web
 
-La web es una **colección de documentos** enlazados a través de [hiperenlaces](https://es.wikipedia.org/wiki/Hiperenlace)
+La web es una **colección de documentos** enlazados a través de [hiperenlaces](https://es.wikipedia.org/wiki/Hiperenlace).
 
-Cada **recurso** queda unívocamente **definido** por su [URL](https://es.wikipedia.org/wiki/Localizador_de_recursos_uniforme) (Localizador de recurso)
+Cada **recurso** queda unívocamente **definido** por su [URL](https://es.wikipedia.org/wiki/Localizador_de_recursos_uniforme) (Localizador de recurso).
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-02.png)
+![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-02.png).
 
-En los servidores hay un fichero especial, **index.html**, que contiene la página principal. Está escrito en **lenguaje HTML**
+En los servidores hay un fichero especial, **index.html**, que contiene la página principal. 
+
+Está escrito en **lenguaje HTML**.
 
 ### Formato URL
 
