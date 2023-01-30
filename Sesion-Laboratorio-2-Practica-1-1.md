@@ -33,7 +33,7 @@
 
 - [ ] **Configura** tu repositorio de prácticas como página web
 - [ ] **Añade** la **URL de tus prácticas** en la página principal de tu repo (About)
-- [ ] **Envíame** la **URL de tus prácticas** en la entrega que tienes en **Aula virtual** solo si no lo has hecho ya: [estudiantes](https://github.com/jesusgpa/2021-2022-CSAAI/wiki#estudiantes).
+- [ ] **Envíame** la **URL de tus prácticas** en la entrega que tienes en **Aula virtual** solo si no lo has hecho ya: [estudiantes](https://github.com/jesusgpa/2021-2023-CSAAI/wiki#estudiantes).
 - [ ] Prueba el ejemplo Hola mundo 1 y déjalo en **P1/S1/hola_mundo.html**
 - [ ] Prueba el ejemplo Hola mundo 2 y déjalo en **P1/S1/hola_mundo2.html**
 - [ ] Haz la plantilla de tu CV en **P1/index.html**
@@ -60,7 +60,7 @@ Crea tu currículum (o falso currículum) utilizando **HTML5** y **CSS3**.
 
 Debe ser una **página estática** alojada en tu **repositorio de Github**, configurado como **página web** (github pages). 
 
-Debe estar accesible en la URL: **https://TU-USUARIO.github.io/2021-2022-CSAAI-Practicas/P1/**
+Debe estar accesible en la URL: **https://TU-USUARIO.github.io/2022-2023-CSAAI-Practicas/P1/**
 
 La página **deberá contener**, al menos, los siguientes elementos:
 
@@ -101,7 +101,7 @@ Para **completar** la operación pinchamos en el botón de **Save**
 
 Nuestro repo se configura como servidor web y en la parte superior aparece la **URL** donde estará nuestra página web. 
 
-En mi caso, como soy el usuario jesusgpa, la URL generada es esta: <https://jesusgpa.github.io/2021-2022-CSAAI-Practicas/>
+En mi caso, como soy el usuario jesusgpa, la URL generada es esta: <https://jesusgpa.github.io/2022-2023-CSAAI-Practicas/>
 
 En tu caso la URL será similar, pero con tu **Nombre de usuario** en vez de jesusgpa
 
@@ -123,7 +123,7 @@ Si has completado el apartado anterior, ya tienes la URL disponible.
 
 La denominaremos: **URL de tus prácticas**, que debe tener esta pinta:
 
-> https://TU-USUARIO.github.io/2021-2022-CSAAI-Practicas/
+> https://TU-USUARIO.github.io/2023-2023-CSAAI-Practicas/
 
 Deberás realizar **dos acciones** con esta URL
 
@@ -151,11 +151,11 @@ Ahora ya es visible para cualquiera
 
 **Envíame** la URL de tus prácticas por **Aula Virtual**. Recuerda que esta URL es la que tiene esta sintáxis: 
 
-> https://TU-USUARIO.github.io/2021-2022-CSAAI-Practicas/
+> https://TU-USUARIO.github.io/2022-2023-CSAAI-Practicas/
 
 ## Poniendo en marcha el hola_mundo
 
-El hola_mundo lo escribimos desde cero y lo probamos en local en la sesión anterior: [Escribiendo el homa mundo desde cero](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-1-Introduccion-a-las-tecnologias-web#introducci%C3%B3n-a-html)
+El hola_mundo lo escribimos desde cero y lo probamos en local en la sesión anterior: [Escribiendo el homa mundo desde cero](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-1-Introduccion-a-las-tecnologias-web#introducci%C3%B3n-a-html)
 
 Deberás guardar este fichero: **hola_mundo.html** en tu repositorio en la **carpeta P1/S1**
 
@@ -163,7 +163,7 @@ Deberás guardar este fichero: **hola_mundo.html** en tu repositorio en la **car
 
 Una vez subido, ya será accesible como página web. Abre la URL de tu repositorio, y añade al final el recurso al que quieres acceder: P1/S1/hola_mundo.html. La **URL completa** de tu **hola mundo** será:
 
-> https://jesusgpa.github.io/2021-2022-CSAAI-Practicas/P1/S1/hola_mundo.html
+> https://jesusgpa.github.io/2022-2023-CSAAI-Practicas/P1/S1/hola_mundo.html
 
 Desde el **navegador** del ordenador verás algo como esto:
 
@@ -341,7 +341,7 @@ Lo **subimos** al repositorio.
 
 Ahora vemos la **nueva página web**, que estará situada en esta URL (con tu nombre de usuario en vez del mío): 
 
-> https://jesusgpa.github.io/2021-2022-CSAAI-Practicas/P1/S1/hola_mundo2.html
+> https://jesusgpa.github.io/2022-2023-CSAAI-Practicas/P1/S1/hola_mundo2.html
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/hello2-09.png)
 
@@ -357,7 +357,7 @@ Esto es debido a las nuevas etiquetas `<meta>` que se han añadido
 
 * Tu CV debe estar en la URL: 
 
-> https://TU-USUARIO.github.io/2021-2022-CSAAI-Practicas/P1/
+> https://TU-USUARIO.github.io/2022-2023-CSAAI-Practicas/P1/
 
 Cuando no se indica fichero, el servidor web devuelve **index.html**. Por tanto, tu CV debe estar en ese fichero
 
@@ -387,12 +387,12 @@ También tenemos lista la plantilla para hacer nuestro CV, según vayamos aprend
 
  [Jesús Parrado Alameda](https://github.com/jesusgpa) (jesusgpa)
 
-![](https://github.com/jesusgpa/2021-2022-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/logos-urjc-gsyc-peloto-jderobot.png)
+![](https://github.com/jesusgpa/2022-2023-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/logos-urjc-gsyc-peloto-jderobot.png)
 # Creditos
 * Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
 * Creado a partir del contenido generado por el profesor [Juan Gonzalez-Gomez](https://github.com/Obijuan)
 # Licencia
-![](https://github.com/jesusgpa/2021-2022-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/attribution-share-alike-creative-commons-license.png)
+![](https://github.com/jesusgpa/2022-2023-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/attribution-share-alike-creative-commons-license.png)
 # Enlaces
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
