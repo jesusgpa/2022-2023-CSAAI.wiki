@@ -47,7 +47,9 @@ En pocos segundos vemos en nuestra pantalla su página principal.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-01.png)
 
-En **ciencia** y en **ingeniería** los problemas complejos se dividen en **capas** o **niveles**. En cada uno de ellos se resuelve un problema concreto.
+En **ciencia** y en **ingeniería** los problemas complejos se dividen en **capas** o **niveles**. 
+
+En cada uno de ellos se resuelve un problema concreto.
 
 ## Historia
 
@@ -88,29 +90,29 @@ Está escrito en **lenguaje HTML**.
 
 ### Formato URL
 
-El **formato** general de las URLs es
+El **formato** general de las URLs es:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-03.png)
 
 ### Funcionamiento
 
-Ejemplo de funcionamiento:. Acceso a una web que tiene un fichero **índice** con **dos imágenes** (A y B) y un **enlace** a otro documento C que tiene otra imagen (D)
+Ejemplo de funcionamiento: Acceso a una web que tiene un fichero **índice** con **dos imágenes** (A y B) y un **enlace** a otro documento C que tiene otra imagen (D).
 
 ¿Qué es lo que ocurre desde que se introduce la URL en el navegador?
 
 Las **Fases** son:
 
-* **Fase 1**: El **usuario** introduce la URL en el navegador. Esta URL puede estar abreviada: www.urjc.es
-* **Fase 2**: El **navegador** convierta la URL en el formato correcto: http://www.urjc.es:80/
-* **Fase 3**: El **navegador** solicita el documento raiz (index.html) al servidor, a través de una solicitud **[HTTP GET](https://developer.mozilla.org/es/docs/Web/HTTP/Methods/GET)** del protocolo **HTTP**
-* **Fase 4**: El **Servidor** devuelve el fichero **index.html**. Queda **almacenado** en la máquina del cliente
+* **Fase 1**: El **usuario** introduce la URL en el navegador. Esta URL puede estar abreviada: www.urjc.es.
+* **Fase 2**: El **navegador** convierta la URL en el formato correcto: http://www.urjc.es:80/.
+* **Fase 3**: El **navegador** solicita el documento raiz (index.html) al servidor, a través de una solicitud **[HTTP GET].(https://developer.mozilla.org/es/docs/Web/HTTP/Methods/GET)** del protocolo **HTTP**.
+* **Fase 4**: El **Servidor** devuelve el fichero **index.html**. Queda **almacenado** en la máquina del cliente.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-04.png)
 
-* **Fase 5**: El navegador abre el fichero index.html y lo analiza. Muestra al usuario su contenido
-* **Fase 6**: El navegador detecta que hay una imagen (A). Pide al servidor el fichero con esa imagen
-* **Fase 7**: El servidor devuelve la imagen A y se almacena en el cliente
-* **Fase 8**: El navegador muestra la imagen
+* **Fase 5**: El navegador abre el fichero index.html y lo analiza. Muestra al usuario su contenido.
+* **Fase 6**: El navegador detecta que hay una imagen (A). Pide al servidor el fichero con esa imagen.
+* **Fase 7**: El servidor devuelve la imagen A y se almacena en el cliente.
+* **Fase 8**: El navegador muestra la imagen.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-05.png)
 
@@ -124,13 +126,13 @@ Por último, en el index.html hay un **enlace** a otro documento html (C), que t
 
 Ese documento es un enlace, por lo que **NO** se solicita el documento al servidor (ni la imagen de la que depende)
 
-Así quedaría después de haberse **completado** el acceso a la página
+Así quedaría después de haberse **completado** el acceso a la página.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S01/figura-06.png)
 
 Es importante ver que los documentos C y D **NO se han descargado** en el cliente. 
 
-Se renderiza en la pantalla el enlace a C, pero no se ha descargado su contenido
+Se renderiza en la pantalla el enlace a C, pero no se ha descargado su contenido.
 
 #### Ejercicio 1
 
