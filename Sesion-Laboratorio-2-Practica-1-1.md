@@ -54,6 +54,7 @@ En esta imagen se muestra el [CV de Hermione Granger](https://elenadr.github.io/
 
 O también puedes echar un vistazo a este otro de [Sara Fernández Torres](https://saraft31.github.io/2020-20121-CSAAI-Practicas/P1/).
 
+<!--
 ## Enunciado de la Práctica 1 (ESPECIFICACIONES)
 
 Crea tu currículum (o falso currículum) utilizando **HTML5** y **CSS3**. 
@@ -70,6 +71,7 @@ La página **deberá contener**, al menos, los siguientes elementos:
 * Lista de elementos
 * La información del CV: formación académica, experiencia laboral, contacto, sobre mí...
 * **Comentarios**: tanto en el fichero HTML como en el CSS, con explicaciones adecuadas
+-->
 
 ## Github pages
 
