@@ -44,7 +44,7 @@
 
 Esto significa que el **contenido** se puede colocar en las **hojas de un árbol**:
 
-![](https://raw.githubusercontent.com/myTeachingURJC/2022-2023-CSAAI/main/S01/figura-07.png)
+![](https://raw.githubusercontent.com/myTeachingURJC/2021-2022-CSAAI/main/S01/figura-07.png)
 
 El tener el documento representando en una **estructura de datos** en memoria nos permite:
 
