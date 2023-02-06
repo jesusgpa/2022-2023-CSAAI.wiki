@@ -84,15 +84,15 @@ Los **encabezados** se representan mediantes las etiquetas **h1**, **h2**, ..., 
 
 Esta es su previsualización en **VSCode**:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-01-h-01.png)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/html-01-h-01.png)
 
 Así es cómo se ve la página en un **teléfono móvil**:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/movil-01.png)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/movil-01.png)
 
 El **árbol** que representa la estructura tendría esta pinta:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-01.svg)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/tree-01.svg)
 
 ### Párrafos
 
@@ -129,11 +129,11 @@ Se utilizan mucho. Típicamente hay **varios párrafos** dentro del cuerpo. Aunq
 
 Se **renderizaría** de la siguiente manera:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-02-p-01.png)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/html-02-p-01.png)
 
 Y la **estructura** del documento sería así (sólo se muestra desde el cuerpo hacia abajo)
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-02.svg)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/tree-02.svg)
 
 ### Listas
 
@@ -184,11 +184,11 @@ Esta etiqueta debe estar siempre **dentro** de alguna de las anteriores
 ```
 Queda **renderizado** de la siguiente manera:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-03-li-01.png)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/html-03-li-01.png)
 
 Y la **estructura** del documento tiene la siguiente pinta
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-03.svg)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/tree-03.svg)
 
 ### Tablas
 
@@ -239,11 +239,11 @@ Las tablas se construyen usando **4 etiquetas**:
 
 Esta es la **previsualización**
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-03-tabla-01.png)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/html-03-tabla-01.png)
 
 Y esta es la **estructura** del documento
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-03-bis.svg)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/tree-03-bis.svg)
 
 ### Botones
 
@@ -268,11 +268,11 @@ Los botones se definen con la etiqueta **button**. Los usaremos junto a **javasc
 
 Este es el **renderizado** de los botones:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-04-botones-01.png)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/html-04-botones-01.png)
 
 Y el **árbol** de la estructura:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-04.svg)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/tree-04.svg)
 
 ## Etiquetas básicas con atributos
 
@@ -282,7 +282,7 @@ Dentro las etiquetas se pueden introducir **atributos**, que nos permiten cambia
 
 Los **enlaces** se establecen con la **etiqueta a** y el **atributo href**, que indica la URL del enlace
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/atributos-01.svg)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/atributos-01.svg)
 
 Se colocan en los **mismos sitios** donde se iría cualquier **texto**. Por defecto se renderizan unos a continuación de otros. Para que estén en líneas diferentes se deben poner en párrafos diferentes
 
@@ -298,13 +298,13 @@ Se colocan en los **mismos sitios** donde se iría cualquier **texto**. Por defe
 <body>
     <h2>Apuntes de CSAAI</h2>
     <p>
-        <a href="https://github.com/jesusgpa/2021-2022-CSAAI/wiki">Página principal</a>
+        <a href="https://github.com/jesusgpa/2022-2023-CSAAI/wiki">Página principal</a>
         : en Github
     </p>
     <h3>Temas que estamos viendo</h3>
     <p>
-        <a href="https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-1-Introduccion-a-las-tecnologias-web">[Tema 1]</a>
-        <a href="https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-2-HTML">[Tema 2]</a>
+        <a href="https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-1-Introduccion-a-las-tecnologias-web">[Tema 1]</a>
+        <a href="https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-2-HTML">[Tema 2]</a>
     </p>
 </body>
 </html>
@@ -312,11 +312,11 @@ Se colocan en los **mismos sitios** donde se iría cualquier **texto**. Por defe
 
 El **renderizado** quedaría así:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-05-enlaces-01.png)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/html-05-enlaces-01.png)
 
 Y esta es la **estructura**:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-05.svg)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/tree-05.svg)
 
 ### Imágenes
 
@@ -343,11 +343,11 @@ Mediante el atributo **alt** especificamos un **texto a colocar** en caso de que
 
 Este es el **renderizado**:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-06-imagen-01.png)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/html-06-imagen-01.png)
 
 Y esta es la **estructura**
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-06.svg)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/tree-06.svg)
 
 ### Elementos bloque y en línea
 
@@ -396,11 +396,11 @@ En este **ejemplo** se definen **3 secciones tipo bloque**, una de ellas dentro 
 ```
 En el **renderizado** podemos ver el resultado. Todos los texto se ven con el **mismo estilo**, porque no se ha definido ninguno particular para cada elemento. Los **tres bloques div** están en **tres líneas separadas**. Mientras que los **dos bloques span** se sitúan a continuación del bloque 2, **en la misma línea**
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-07-genericas-01.png)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/html-07-genericas-01.png)
 
 Este es el árbol son su **estructura**:
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-07.svg)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/tree-07.svg)
 
 ### Agrupando e identificando elementos
 
@@ -445,11 +445,11 @@ El elemento **h2** y la **sección 1** están agrupadas en la **clase Grupo1**. 
 
 Así quedaría el **renderizado**
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/html-08-grupos-01.png)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/html-08-grupos-01.png)
 
 Y esta es la **estructura**
 
-![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S02/tree-08.svg)
+![](https://github.com/myTeachingURJC/2022-2023-CSAAI/raw/main/S02/tree-08.svg)
 
 ### Comentarios
 
@@ -480,12 +480,12 @@ Como en cualquier lenguaje de programación, se pueden colocar **comentarios** (
 
  [Jesús Parrado Alameda](https://github.com/jesusgpa) (jesusgpa)
 
-![](https://github.com/jesusgpa/2021-2022-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/logos-urjc-gsyc-peloto-jderobot.png)
+![](https://github.com/jesusgpa/2022-2023-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/logos-urjc-gsyc-peloto-jderobot.png)
 # Creditos
 * Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
 * Creado a partir del contenido generado por el profesor [Juan Gonzalez-Gomez](https://github.com/Obijuan)
 # Licencia
-![](https://github.com/jesusgpa/2021-2022-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/attribution-share-alike-creative-commons-license.png)
+![](https://github.com/jesusgpa/2022-2023-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/attribution-share-alike-creative-commons-license.png)
 # Enlaces
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
