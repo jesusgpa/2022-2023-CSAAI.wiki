@@ -21,7 +21,7 @@
 - [ ] Haz los ejemplos de la [sesión 2 de teoría](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-2-HTML) en P1/S2
 - [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
 - [ ] Crea una página índice con enlaces a todos los ejemplos: P1/S2/index.html
-<!-- - [ ] Continua trabajando en tu práctica del CV -->
+- [ ] Vamos a revisar la plantilla para el CV y añadir nuevos elementos
 
 ## ¡A practicar!
 
@@ -45,11 +45,11 @@ Así es como se ve en un teléfono móvil:
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L03/html-index-02.png)
 
-<!-- Continua con tu **práctica del CV**. 
+Entendiendo la plantilla para tu **práctica del CV**. 
 
 Todavía no sabemos cómo darle estilo, pero ya puede añadir imágenes y estructura.
 
--->
+Vamos a revisar sus elementos y a hacer algunas modificaciones.
 
 
 ## Resumen de tareas a realizar
@@ -57,7 +57,7 @@ Todavía no sabemos cómo darle estilo, pero ya puede añadir imágenes y estruc
 - [ ] Haz los ejemplos de la [sesión 2 de teoría](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-2-HTML) en P1/S2
 - [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
 - [ ] Crea una página índice con enlaces a todos los ejemplos: P1/S2/index.html
-<!-- - [ ] Continua trabajando en tu práctica del CV -->
+- [ ] Empezar a trabajar con la plantilla del CV
 
 ## Conclusiones
 
