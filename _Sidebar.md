@@ -6,16 +6,16 @@
 
 * [S0: Presentación](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/S0)  
 * [S1: Introducción a las tecnologías web](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-1-Introduccion-a-las-tecnologias-web)  
-* [S2: HTML](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-2-HTML)
+* [S2: HTML I](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-2-HTML)
 <!-- * [S3: CSS](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-3-CSS)
-* [S4: Javascript](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-4-Javascript)
+* [S4: Javascript I](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-4-Javascript)
 * [S5: Javascript II](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-5-Javascript-II)
 * [S6: Animaciones 2D](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-6-Animaciones)
-* [S7: HTML (Parte-2)](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-7-HTML-Parte-2)
+* [S7: HTML II)](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-7-HTML-Parte-2)
 * [S8: Codif. Multimedia I](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-8-Codificacion-Multimedia-I)
-* [S9: Codif. Multimedia (II)](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-9-Codificacion-Multimedia-II)
+* [S9: Codif. Multimedia II](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-9-Codificacion-Multimedia-II)
 * [S10: Com. Multimedia I](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-10-Comunicacion-Multimedia-I)
-* [S11: Comunicac. Multimedia (II)](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-11-Comunicacion-Multimedia-II)
+* [S11: Comunicac. Multimedia II](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-11-Comunicacion-Multimedia-II)
 -->
 
 ## Práctica 0: Herramientas
