@@ -1,7 +1,7 @@
 # Sesión 3: CSS
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Jueves, 10-Febrero-2022 
+* **Fecha**: Jueves, 14 Febrero 2023 
 * **Objetivos de la sesión**:
   * Aprender los conceptos básicos de estilo, usando el estándar CSS, para empezar a practicarlo en el laboratorio
 
