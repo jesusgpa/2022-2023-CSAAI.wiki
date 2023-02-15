@@ -323,9 +323,9 @@ Continúa con la creación de tu CV.
 Ya tienes todos los ingredientes.
 
 
-## Resumen de tareas a realizar
+## Práctica recomendada
 
-- [ ] Haz los ejemplos de la [sesión 3 de teoría](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/S3:-CSS) en P1/S3
+- [ ] Haz los ejemplos de la [sesión 3 de teoría](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-3-CSS) en P1/S3
 - [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
 - [ ] Continua trabajando en tu práctica del CV
 
