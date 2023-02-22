@@ -200,7 +200,7 @@ Si ahora pinchamos en la **pestaña de la consola**, veremos que efectivamente s
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-07.png)
 
-Volvemos al depurador. **Avanzamos un par de pasos+*, pinchando en **STEP OVER** dos veces, y el fondo del párrafo se pone **amarillo**
+Volvemos al depurador. Avanzamos un par de pasos, pinchando en **STEP OVER** dos veces, y el fondo del párrafo se pone **amarillo**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-08.png)
 
@@ -244,16 +244,15 @@ Modifica el programa anterior para que se añada un '1' al final del párrafo ca
 
 Coloca otro botón y haz que se añada otro número diferente al pulsarlo (por ejemplo el 2). 
 
-Esto todavía no es una calculadora, pero se va acercando 🙂
+<!-- Esto todavía no es una calculadora, pero se va acercando 🙂 -->
 
-## Resumen de tareas a realizar
+## Ejercicios recomendados
 
-- [ ] Haz los ejemplos de la [sesión 4 de teoría](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-4-Javascript) en P2/S4
+- [ ] Haz los ejemplos de la [sesión 4 de teoría](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-4-Javascript) en P2/S4
 - [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
 - [ ] Haz el ejemplo 10
 - [ ] Haz los ejercicios del 1 al 4 propuestos en la práctica
-- [ ] Con lo que llevas hecho, piensa cómo podrías hacer una calculadora
-
+<!-- - [ ] Con lo que llevas hecho, piensa cómo podrías hacer una calculadora -->
 
 ## Conclusiones
 
