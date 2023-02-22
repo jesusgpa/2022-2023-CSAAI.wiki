@@ -180,7 +180,7 @@ Lo comprobamos haciendo **click en el párrafo**.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L05/Images/debug-04.png)
 
-Aparece un mensaje indicando que l**a ejecución está detenida+*. 
+Aparece un mensaje indicando que la ejecución está detenida. 
 
 Está en la línea 8. 
 
