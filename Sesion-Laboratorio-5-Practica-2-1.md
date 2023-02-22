@@ -17,7 +17,7 @@
 * [Comprobando elementos en la consola](#comprobando-elementos-en-la-consola)  
 * [Usando el depurador del navegador](#usando-el-depurador-del-navegador)  
 * [¡A practicar!](#a-practicar)
-* [Ejercicios recomendados](#Ejercicios recomendados)  
+* [Ejercicios recomendados](##Ejercicios recomendados)  
 * [Conclusiones](#conclusiones)
 * [Autores](#autores)
 * [Licencia](#licencia)
