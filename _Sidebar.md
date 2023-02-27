@@ -60,6 +60,6 @@
 
 ### Curso 2022/2023
 
-* [2023 - 16 de Marzo: Parcial 1 ]  
+* [2023 - 16 de Marzo: L3210 9:00 - 12:00 Parcial 1 ]  
 * [2023 - 22 de Mayo L3208 9:00 - 12:00 : Parcial 2 ]
 * [2023 - 14 de Junio L3208 18:00 - 21:00 : Final. Conv. extraordinaria ]
