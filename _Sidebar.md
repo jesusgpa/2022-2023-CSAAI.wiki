@@ -59,8 +59,7 @@
 * **2021-Junio-29: Extra** ([Enunciado y Soluciones](https://github.com/myTeachingURJC/2020-2021-CSAAI/wiki/Examen:-2021_06_29))
 
 ### Curso 2022/2023
-<!--
-* [2022 - 15 de Marzo: Parcial 1 ]  
-* [2022 - 19 de Mayo: Parcial 2 ]
-* [2022 - 2 de Julio: Final. Conv. extraordinaria ]
--->
+
+* [2023 - 16 de Marzo: Parcial 1 ]  
+* [2023 - 22 de Mayo L3208 9:00 - 12:00 : Parcial 2 ]
+* [2023 - 14 de Junio L3208 18:00 - 21:00 : Final. Conv. extraordinaria ]
