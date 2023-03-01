@@ -1,7 +1,7 @@
 # Sesión Laboratorio 6: Práctica 2-2
 
 * **Tiempo**: 2h
-* **Fecha**: Jueves, 3 de Marzo de 2022
+* **Fecha**: Jueves, 2 de Marzo de 2023
 * **Objetivos de la sesión**:
   * Practicar con ejemplos
   * Implementar una calculadora "cutre"
