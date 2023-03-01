@@ -560,7 +560,7 @@ En esta **animación** se muestra el funcionamiento.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L06/Images/calc1-01.gif)
 
-
+<! -- 
 ## ¡A practicar!
 
 Recuerda: hacer la calculadora es la excusa para aprender javascript. 
@@ -586,7 +586,7 @@ Para ello tendrás que implementar la **máquina de estados**.
 Una vez que te funcione, **añade estilo** para que tenga una estética más bonita. 
 
 Te propongo como **reto** que uses el **estilo** para que tu **calculadora sea usable desde el teléfono móvil**.
-
+-->
 
 ## Práctica recomendada
 
