@@ -560,7 +560,7 @@ En esta **animación** se muestra el funcionamiento.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L06/Images/calc1-01.gif)
 
-<! -- 
+<!-- 
 ## ¡A practicar!
 
 Recuerda: hacer la calculadora es la excusa para aprender javascript. 
