@@ -50,7 +50,24 @@ for (let j = 0; j < secretkey.length; j++) {
 
 ## TIP: Intenta crear funciones que puedas llamar desde tus funciones de callback asociadas a las acciones de los botones.
 
+Este es un ejemplo genérico.
 
+```javascript
+
+check_entorno() {
+  //-- Comprobaciones antes de empezar
+  //-- ...
+  return ok;
+}
+
+gui.start.onclick = () => {
+  
+  if(check_entorno()) {
+    //-- Si todo está ok ejecutamos la funcionalidad de la función de callback asociada al evento click.
+  }
+}
+
+```
 
 # Autor
 
