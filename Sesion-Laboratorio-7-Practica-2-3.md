@@ -10,10 +10,14 @@
 Aprovecha para avanzar con la práctica 2 (BOOM) todo lo que puedas.
 
 
+## Función que nos devuelve un número aleatorio
+
+Esta función puede ser muy útil para conseguir los números de la clave secreta.
+
 ```javascript
 //-- Generar números aleatorios con un valor máximo
 function getRandomInt(max) {
-    return Math.floor(Math.random * max);
+    return Math.floor(Math.random() * max);
 }
 ```
 
