@@ -48,7 +48,7 @@ for (let j = 0; j < secretkey.length; j++) {
 }
 ```
 
-
+## TIP: Intenta crear funciones que puedas llamar desde tus funciones de callback asociadas a las acciones de los botones.
 
 # Autor
 
