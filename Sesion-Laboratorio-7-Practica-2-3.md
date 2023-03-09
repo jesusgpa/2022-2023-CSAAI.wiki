@@ -3,11 +3,19 @@
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 9 de Marzo de 2023
 * **Objetivos de la sesión**:
-  * Trabajar en la calculadora
+  * Trabajar en la práctica 2
 
 ## ¡A practicar!
 
 Aprovecha para avanzar con la práctica 2 (BOOM) todo lo que puedas.
+
+
+```javascript
+//-- Generar números aleatorios con un valor máximo
+function getRandomInt(max) {
+    return Math.floor(Math.random * max);
+}
+```
 
 # Autor
 
