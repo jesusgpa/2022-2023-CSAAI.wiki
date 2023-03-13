@@ -749,7 +749,7 @@ Cada vez que se pulsa un botón se **inicializa el tiempo** a 0 (por si ya estuv
 
 Vamos a hacer sonar los rebotes en las paredes.
 
-Utilizando el **[ejemplo 13 de la sesión 6 de Animaciones](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-6-Animaciones#ejemplo-13-rect%C3%A1ngulo-rebotando-dentro-del-canvas-en-2d)**, vamos a hacer que suene al rebotar en las paredes.
+Utilizando el **[ejemplo 13 de la sesión 6 de Animaciones](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-6-Animaciones#ejemplo-13-rect%C3%A1ngulo-rebotando-dentro-del-canvas-en-2d)**, vamos a hacer que suene al rebotar en las paredes.
 
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/S06/Images/anim-cube-06.gif)
