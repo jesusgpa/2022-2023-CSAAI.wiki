@@ -48,7 +48,7 @@ En HTML existen **elementos de interfaz** para que el **usuario** introduzca dat
 
 Ya conocemos uno de ellos: los **botones**. 
 
-Con ellos el usuario introduce los **números** y **operaciones** en la calculadora de la práctica 2. 
+Con ellos el usuario introduce los **números** y **operaciones** en la calculadora. 
 
 Pero existen otros elementos: entradas de texto, de color, de fichero, de números, deslizadores, selectores... 
 
