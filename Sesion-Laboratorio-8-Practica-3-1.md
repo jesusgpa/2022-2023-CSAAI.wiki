@@ -156,7 +156,6 @@ Ya sabemos **hacer animaciones** en javascript, y tenemos una ligera idea de có
 
 Pintar en el canvas ya no tiene secretos...
 
--->
 
 # Autor
 
