@@ -3,20 +3,53 @@
 * **Tiempo**: 2h
 * **Fecha**: Martes, 21 de Marzo de 2023
 * **Objetivos de la sesión**:
-  * Enunciado de la práctica 3
+  * Enunciado de la práctica 3 tiro parabólico
   * Practicar con las animaciones: bola rebotando
 
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
-* [Enunciado de la práctica 3 (ESPECIFICACIONES)](#enunciado-de-la-pr%C3%A1ctica-3-especificaciones)  
-  * [Mejoras](#mejoras)  
+* <!--[Enunciado de la práctica 3 ](#enunciado-de-la-pr%C3%A1ctica-3-especificaciones)  
+  * [Mejoras](#mejoras)  -->
 * [¡A practicar!](#a-practicar)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
+
+## Introducción
+
+Para practicar con la **generación de animaciones** vamos a implementar un tiro parabólico.
+
+Intentaremos alcanzar un objetivo lanzando un proyectil que seguirá un [movimiento parabólico](https://es.wikipedia.org/wiki/Movimiento_parab%C3%B3lico).
+
+## Enunciado de la Práctica 3 (ESPECIFICACIONES)
+
+Programar en **javascript**, en el navegador, un tiro parabólico siguiente los requisitos de la entrega que encontrarás en el aula virtual. 
+
+Deberás incluir en el fichero **README.md** de la práctica 3 un **manual de usuario básico** indicando el funcionamiento de tu juego e **indicando explícitamente** las **mejoras** que has introducido
+
+El juego deberá está accesible desde la URL: **https://TU-USUARIO-GITHUB.github.io/2022-2023-CSAAI-Practicas/P3/** 
+
+### Mejoras
+
+Puedes introducir las mejoras adicionales que consideres necesarias. 
+
+Algunas propuestas de mejora son:
+
+* Lanzar el proyectil al apretar la **tecla espacio**.
+* Limitar el número de intentos a 3 y actualizar el número de intentos cada vez que fallamos. 
+* Llevar un marcador de puntuación que suma puntos en función del intento y resta cuando fallamos.
+* Añadir sonidos para el impacto, el lanzamiento o el fallo.
+* Limitar el número de intentos también en el tiempo con un cronómetro.
+* Imágenes para el fondo y cada uno de los elementos.
+
+No hay límite para la imaginación, solo asegurate de cumplir con los requisitos básicos.
+
+Aunque por desgracia vivimos una situación de conflicto, y si quieres darle un aire más bélico está ok, también puedes ser reivindicativo, o utilizar el humor.
+
+También nos podemos expresar con la tecnología.
 
 <!-- 
 ## Introducción
@@ -76,7 +109,15 @@ Algunas propuestas de mejora son:
 
 Para **orientarte** en el diseño de la práctica 3 se proponen las siguientes actividades:
 
-* Haz desde cero todos los **ejemplos** mostrados en la [Sesión 6 de Teoría: Animaciones 2D](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-6-Animaciones). Asegúrate de probarlos y entenderlos. Guárdalos en el **directorio P3/S6** de tus prácticas. Si los subes al repositorio serán la prueba objetiva de que has estado trabajando.
+Si no los has hecho ya en clase.
+
+Haz desde cero todos los **ejemplos** mostrados en la [Sesión 6 de Teoría: Animaciones 2D](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-6-Animaciones). 
+
+Asegúrate de probarlos y entenderlos. 
+
+Guárdalos en el **directorio P3/S6** de tus prácticas. 
+
+Si los subes al repositorio serán la prueba objetiva de que has estado trabajando.
 
 <!--
 * Haz los siguientes ejercicios para practicar y pensar sobre la práctica. Guárdalos en el **directorio P3/L8**. Dale los nombres que consideres.
@@ -105,8 +146,8 @@ Modifica el ejemplo anterior para que cada vez que la bola rebase la parte infer
 
 - [ ] Haz los ejemplos de la [Sesión 6 de Teoría: Animaciones 2D](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-6-Animaciones) en P3/S6
 - [ ] Súbelos al repo y compruébalos desde el ordenador y el teléfono móvil
-- [ ] Haz los ejercicios del 1 al 5 propuestos en esta sesión (L8). Súbelos con los nombres que quieras al directorio P3/L8
-- [ ] Con lo que llevas hecho, piensa cómo podrías implementar las partes que quedan del juego
+<!-- - [ ] Haz los ejercicios del 1 al 5 propuestos en esta sesión (L8). Súbelos con los nombres que quieras al directorio P3/L8 -->
+- [ ] Con lo que llevas hecho, piensa cómo podrías implementar cada uno de los elementos del juego.
 
 
 ## Conclusiones
