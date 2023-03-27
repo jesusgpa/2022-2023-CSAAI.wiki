@@ -171,6 +171,31 @@ function lanzar()
   requestAnimationFrame(lanzar);
 }
 ```
+Con esto tendremos posicionado el proyectil:
+
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L09/Imagenes/tiro-parabolico-proyectil.jpg)
+
+Pero no se moverá, porque nos falta un detalle.
+
+Añadir la función de callback para botón de lanzamiento.
+
+Algo que ya hemos visto en las sesiones anteriores y que tiene esta pinta.
+
+Primero localizamos el elemento en nuestro documento html.
+
+```js
+//-- Acceder al botón de disparo
+const btnLanzar = document.getElementById("btnLanzar");
+```
+
+Y después le asociamos la función de retrollamada.
+
+```js
+//-- Función de retrollamada del botón de disparo
+btnLanzar.onclick = () => {
+    lanzar();
+}
+```
 
 ## Introducción a las animaciones.
 
