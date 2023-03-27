@@ -100,19 +100,16 @@ Estilos para el campo de tiro
 }
 
 ```
+Con lo que tenemos lo más básico para empezar.
+
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L09/Images/tiro-parabolico-inicio.jpg)
 
 
-## ¡A practicar!
+Es hora de practicar.
 
-Introducción a las animaciones.
+## Introducción a las animaciones.
 
 [Sesión 6 Animaciones](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-6-Animaciones)
-
-
-### Ejercicio 2: Sonidos
-
-Prueba el ejemplo **6** de la [Sesión 7: HTML (2)](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-7-HTML-Parte-2) sobre los sonidos. 
-
 
 ### Si has pensado en añadir sonidos 
 
@@ -122,6 +119,9 @@ Estos son algunos **sonidos del rebote** de una pelota en la raqueta y en las pa
 * [Pong-rebote.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/pong-rebote.mp3)
 * [Pong-tanto.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/pong-tanto.mp3)
 
+Encontrarás como utilizar los sonidos en esta sesión.
+
+[Sesión 7: HTML II](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-7-HTML-Parte-2)
 
 ## Resumen de tareas 
 
