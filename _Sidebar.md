@@ -37,8 +37,8 @@
 ## Práctica 3: Tiro parabólico
 
 * [L8: Mis primeras animaciones](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-8-Practica-3-1)
-<!-- * [L9: Teclas y sonidos](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-9-Practica-3-2) 
-* [L10: Destruyendo ladrillos](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-10-Practica-3-3)
+* [L9: La receta para empezar](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-9-Practica-3-2) 
+<!-- * [L10: Destruyendo ladrillos](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-10-Practica-3-3)
 
 ## Práctica 4: Procesado de imagen
 
