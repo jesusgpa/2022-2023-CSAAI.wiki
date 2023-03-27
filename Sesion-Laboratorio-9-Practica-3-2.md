@@ -11,8 +11,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
-* [Es hora de practicar](#a-practicar)
-* [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
+* [Es hora de practicar](#es-hora-de-practicar)  
 * [Conclusiones](#conclusiones)
 * [Autores](#autores)
 * [Licencia](#licencia)
@@ -104,7 +103,6 @@ Con lo que tenemos lo más básico para empezar.
 
 ![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L09/Imagenes/tiro-parabolico-inicio.jpg)
 
-Es hora de practicar.
 
 ## Empezamos por el proyectil
 
@@ -112,7 +110,7 @@ Te recomiendo que utilices diferentes funciones para cada una de las acciones qu
 
 Por ejemplo, esta podría ser tu función para dibujar el proyectil.
 
-´´´js
+```js
 //-- función para pintar el proyectil
 function dibujarP(x,y,lx,ly,color) {
 
@@ -133,7 +131,7 @@ function dibujarP(x,y,lx,ly,color) {
 
     ctx.closePath();
 }
-´´´
+```
 
 Porque así tendrás funciones especializadas para cada trabajo que podrás llamar desde diferentes puntos de tu animación.
 
@@ -141,20 +139,20 @@ Además tenemos que colocar el proyectil en una posición determinada al princip
 
 También te recomiendo utilizar variables que puedes actualizar durante la animación.
 
-´´´js
+```js
 //-- Coordenadas iniciales del proyectil
 let xop = 5;
 let yop = 345;
 let xp = xop;
 let yp = yop;
-´´´
+```
 
 
 ## Introducción a las animaciones.
 
 [Sesión 6 Animaciones](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-6-Animaciones)
 
-### Si has pensado en añadir sonidos 
+## Si has pensado en añadir sonidos 
 
 Estos son algunos **sonidos del rebote** de una pelota en la raqueta y en las paredes en el juego original del **PONG** por si los quieres utilizar para hacer pruebas:
 
@@ -166,7 +164,7 @@ Encontrarás como utilizar los sonidos en esta sesión.
 
 [Sesión 7: HTML II](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-7-HTML-Parte-2)
 
-## Resumen de tareas 
+## Es hora de practicar 
 
 - [ ] Plantea el canvas inicial.
 - [ ] Añade los primeros elementos.
@@ -176,7 +174,7 @@ Encontrarás como utilizar los sonidos en esta sesión.
 
 ## Conclusiones
 
-Con esta sesión puedes empezar a posicionar los elementos básicos en el canvas y añadir un movimiento básico.
+Con esta sesión puedes empezar a posicionar los elementos en el canvas y añadir un movimiento básico.
 
 # Autor
 
