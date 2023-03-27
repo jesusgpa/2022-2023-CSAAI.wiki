@@ -20,10 +20,10 @@
 
 ## Introducción
 
-En la sesión 
+Como si fuese una receta de cocina, vamos a recordar los elementos básicos que vamos a necesitar y dónde encontrarlos.
 
 
-El esqueleto de nuestros programas de animación será siempre así:
+Empezamos por el esqueleto del programa de animación, debe seguir esta estructura:
 
 ```javascript
 //-- Declaración de variables y objetos
@@ -50,6 +50,57 @@ function update()
 //-- Hay que llamar a update la primera vez
 update();
 ```
+
+Vamos a necesitar un canvas donde empezar colocar los elementos, y para eso necesitamos un documento html.
+
+```html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiro parabólico</title>
+
+    <!-- Hoja de estilo -->
+    <link rel="stylesheet" href="tp1.css">
+
+    <!-- Código javascript -->
+    <script src="tp1.js" defer></script>
+
+</head>
+<body>
+
+
+    <h1>Tiro parabólico</h1>
+    <canvas id="ctiro"></canvas>
+
+    <input type="button" id="btnLanzar" value="Lanzar">
+    <input type="button" id="btnIniciar" value="Iniciar">
+
+</body>
+</html>
+
+```
+
+Y algo de CSS.
+
+```css
+/* 
+Estilos para el campo de tiro
+*/  
+
+#ctiro {
+  background-color: lightblue;
+  border-style: solid;
+  border-width: 1px;
+  border-color: black;
+  border-radius: 5px;
+}
+```
+
+[Sesión 6 Animaciones](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-6-Animaciones)
 
 
 El objetivo de esta sesión de laboratorio es que implementes el **control de la raqueta mediante teclas**, y añadas **sonidos** cuando la pelota choca contra la raqueta y las paredes. 
