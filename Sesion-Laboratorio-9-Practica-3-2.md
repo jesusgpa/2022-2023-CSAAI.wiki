@@ -147,6 +147,30 @@ let xp = xop;
 let yp = yop;
 ```
 
+Y por supuesto no olvides llamar a la función de posición del proyectil dentro de tu función de animación.
+
+```js
+//-- Dibujar el proyectil
+dibujarP(xop, yop, 50, 50, "green"); // Pintar el proyectil
+
+
+//-- Función principal de actualización
+function lanzar() 
+{
+  //-- Implementación del algoritmo de animación:
+
+  //-- 1) Actualizar posición de los elementos
+
+  //-- 2) Borrar el canvas
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  //-- 3) Pintar los elementos en el canvas
+  dibujarP(xp, yp, 50, 50, "blue"); // Pintar el proyectil
+
+  //-- 4) Repetir
+  requestAnimationFrame(lanzar);
+}
+```
 
 ## Introducción a las animaciones.
 
