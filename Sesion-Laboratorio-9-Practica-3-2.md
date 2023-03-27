@@ -325,7 +325,7 @@ function lanzar()
 
 Y ahora ya tendrás todos los elementos para empezar.
 
-![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L09/Imagenes/tiro-parabolico-proyectil-elementos.jpg)
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L09/Imagenes/tiro-parabolico-elementos.jpg)
 
 ## Y vuelta a empezar
 
