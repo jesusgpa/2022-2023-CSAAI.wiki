@@ -197,6 +197,48 @@ btnLanzar.onclick = () => {
 }
 ```
 
+## Esto no se mueve...
+
+Claro, es porque no hemos añadido la física de nuestro movimiento para el proyectil.
+
+Como estamos empezando, vamos darle un movimiento rectilíneo sobre el eje X.
+
+Si te acuerdas, esto ya lo vimos en una sesión anterior para desplazar un rectángulo de color rojo por el canvas.
+
+Tenemos que definir la velocidad del proyectil, y actualizar la posición dentro de la función de animación.
+
+```js
+//-- Dibujar el proyectil
+dibujarP(xop, yop, 50, 50, "green"); // Pintar el proyectil
+
+//-- Velocidad del proyectil
+let velp = 5;
+
+//-- Función principal de actualización
+function lanzar() 
+{
+  //-- Implementación del algoritmo de animación:
+
+  //-- 1) Actualizar posición de los elementos
+  xp = xp + velp;
+
+  //-- 2) Borrar el canvas
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  //-- 3) Pintar los elementos en el canvas
+  dibujarP(xp, yp, 50, 50, "blue"); // Pintar el proyectil
+
+  //-- 4) Repetir
+  requestAnimationFrame(lanzar);
+}
+```
+
+Y ahora sí, cuando pulses lanzar verás el proyectil moverse hacia la derecha.
+
+Para resaltar que ha comenzado el movimiento, puedes cambiar el proyectil de color.
+
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L09/Imagenes/tiro-parabolico-proyectil-en-movimiento.jpg)
+
 ## Introducción a las animaciones.
 
 [Sesión 6 Animaciones](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-6-Animaciones)
