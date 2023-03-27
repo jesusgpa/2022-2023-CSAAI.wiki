@@ -11,7 +11,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
-* [¡A practicar!](#a-practicar)
+* [Es hora de practicar](#a-practicar)
 * [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
 * [Conclusiones](#conclusiones)
 * [Autores](#autores)
@@ -105,6 +105,50 @@ Con lo que tenemos lo más básico para empezar.
 ![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L09/Imagenes/tiro-parabolico-inicio.jpg)
 
 Es hora de practicar.
+
+## Empezamos por el proyectil
+
+Te recomiendo que utilices diferentes funciones para cada una de las acciones que vamos a necesitar.
+
+Por ejemplo, esta podría ser tu función para dibujar el proyectil.
+
+´´´js
+//-- función para pintar el proyectil
+function dibujarP(x,y,lx,ly,color) {
+
+    //-- Pintando el proyectil
+    ctx.beginPath();
+
+    //-- Definir un rectángulo de dimensiones lx x ly,
+    ctx.rect(x, y, lx, ly);
+
+    //-- Color de relleno del rectángulo
+    ctx.fillStyle = color;
+
+    //-- Mostrar el relleno
+    ctx.fill();
+
+    //-- Mostrar el trazo del rectángulo
+    ctx.stroke();
+
+    ctx.closePath();
+}
+´´´
+
+Porque así tendrás funciones especializadas para cada trabajo que podrás llamar desde diferentes puntos de tu animación.
+
+Además tenemos que colocar el proyectil en una posición determinada al principio.
+
+También te recomiendo utilizar variables que puedes actualizar durante la animación.
+
+´´´js
+//-- Coordenadas iniciales del proyectil
+let xop = 5;
+let yop = 345;
+let xp = xop;
+let yp = yop;
+´´´
+
 
 ## Introducción a las animaciones.
 
