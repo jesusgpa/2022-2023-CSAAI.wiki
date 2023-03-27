@@ -6,7 +6,7 @@
   * Posicionar el proyectil
   * Posicionar el objetivo
   * Añadir un botón de lanzar y de inicio
-  * Intentar obtener las ecuaciones de movimiento en el canvas.
+  * Obtener las ecuaciones de movimiento en el canvas.
 
 ## Contenido
 
@@ -20,7 +20,37 @@
 
 ## Introducción
 
-Continuamos con el video juego retro: El Breakout. 
+En la sesión 
+
+
+El esqueleto de nuestros programas de animación será siempre así:
+
+```javascript
+//-- Declaración de variables y objetos
+
+//-- Obtención del canvas y de los elementos HTML a usar
+
+//-- Función principal de actualización
+function update() 
+{
+  //-- Implementación del algoritmo de animación:
+
+  //-- 1) Actualizar posición de los elementos
+
+  //-- 2) Borrar el canvas
+
+  //-- 3) Pintar los elementos en el canvas
+
+  //-- 4) Repetir
+  requestAnimationFrame(update);
+}
+
+//-- Otras funciones....
+
+//-- Hay que llamar a update la primera vez
+update();
+```
+
 
 El objetivo de esta sesión de laboratorio es que implementes el **control de la raqueta mediante teclas**, y añadas **sonidos** cuando la pelota choca contra la raqueta y las paredes. 
 
