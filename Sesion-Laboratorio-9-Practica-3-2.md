@@ -25,7 +25,7 @@ Como si fuese una receta de cocina, vamos a recordar los elementos básicos que 
 
 Empezamos por el esqueleto del programa de animación, debe seguir esta estructura:
 
-```javascript
+```js
 //-- Declaración de variables y objetos
 
 //-- Obtención del canvas y de los elementos HTML a usar
@@ -103,7 +103,6 @@ Estilos para el campo de tiro
 Con lo que tenemos lo más básico para empezar.
 
 ![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L09/Imagenes/tiro-parabolico-inicio.jpg)
-![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/S07/Images/input-01.png)  
 
 Es hora de practicar.
 
