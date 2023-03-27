@@ -239,6 +239,98 @@ Para resaltar que ha comenzado el movimiento, puedes cambiar el proyectil de col
 
 ![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L09/Imagenes/tiro-parabolico-proyectil-en-movimiento.jpg)
 
+## Mejor si tenemos un objetivo
+
+Si has llegado hasta aquí, te resultará sencillo hacer algo parecido para situar el objetivo dentro del canvas.
+
+Por un lado tendrás que definir sus coordenadas iniciales.
+
+```js
+//-- Coordenadas iniciales del objetivo
+let xomin = 200;
+let xomax = 770;
+let xo = 500; //getRandomXO(xomin,xomax);
+let yo = 370;
+```
+
+Recuerda que en la práctica, la posición del objetivo debe ser diferente cada vez.
+
+Por eso te recomiendo utilizar una función que devuelva una posición aleatoria sobre el eje X entre un mínimo y un máximo.
+
+Si no recuerdas cómo utilizar la biblioteca matemática para obtener un número aleatorio tienes un buen ejemplo en esta sesión.
+
+[Sesión Laboratorio 7: Práctica 2-3](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-7-Practica-2-3)
+
+
+Una vez resuelto eso.
+
+Necesitarás una función para pintar el objetivo.
+
+```js
+//-- función para pintar el objetivo
+function dibujarO(x,y) {
+
+    //-- Pintando el objetivo
+    ctx.beginPath();
+
+    //-- Dibujar un circulo: coordenadas x,y del centro
+    //-- Radio, Angulo inicial y angulo final
+    ctx.arc(x, y, 25, 0, 2 * Math.PI);
+    ctx.strokeStyle = 'blue';
+    ctx.lineWidth = 2;
+    ctx.fillStyle = 'red';
+
+    //-- Dibujar el relleno
+    ctx.fill()    
+
+    //-- Dibujar el trazo
+    ctx.stroke();
+
+    ctx.closePath();
+}
+```
+
+Sin olvidar actualizar la función de animación.
+
+```js
+//-- Dibujar el objetivo
+dibujarO(xo,yo); // Pintar el objetivo
+
+//-- Dibujar el proyectil
+dibujarP(xop, yop, 50, 50, "green"); // Pintar el proyectil
+
+//-- Velocidad del proyectil
+let velp = 1;
+
+//-- Función principal de actualización
+function lanzar() 
+{
+  //-- Implementación del algoritmo de animación:
+
+  //-- 1) Actualizar posición de los elementos
+  xp = xp + velp;
+
+  //-- 2) Borrar el canvas
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  //-- 3) Pintar los elementos en el canvas
+  dibujarO(xo,yo); // Pintar el objetivo
+
+  dibujarP(xp, yp, 50, 50, "blue"); // Pintar el proyectil
+
+  //-- 4) Repetir
+  requestAnimationFrame(lanzar);
+}
+```
+
+Y ahora ya tendrás todos los elementos para empezar.
+
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L09/Imagenes/tiro-parabolico-proyectil-elementos.jpg)
+
+## Y vuelta a empezar
+
+
+
 ## Introducción a las animaciones.
 
 [Sesión 6 Animaciones](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-6-Animaciones)
