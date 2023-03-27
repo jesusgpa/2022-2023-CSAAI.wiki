@@ -327,9 +327,41 @@ Y ahora ya tendrás todos los elementos para empezar.
 
 ![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L09/Imagenes/tiro-parabolico-elementos.jpg)
 
-## Y vuelta a empezar
+## Vuelta a empezar
 
+Un último detalles antes de dejarte trabajar.
 
+Seguro que te has dado cuenta que lanzamos el proyectil y sigue hasta el infinito.
+
+No vuelve.
+
+Solo para cuando actualizamos el navegador.
+
+Pero hay otra forma de poner todo como al principio sin tener que refrescar.
+
+Para eso tenemos el botón de iniciar.
+
+Hasta ahora no hacía nada, pero vamos a añadir la función de callback que trae de vuelta el proyectil viajero.
+
+Lo primero es encontrarlo dentro de nuestro documento.
+
+```js
+//-- Acceder al botón de inicio
+const btnIniciar = document.getElementById("btnIniciar");
+```
+
+Y después le asociaremos la siguiente función de callback.
+
+```js
+//-- Función de retrollamada del botón iniciar
+btnIniciar.onclick = () => {
+    location.reload();
+}
+```
+
+Ahora al pulsar Iniciar todo volverá al punto de partida.
+
+Recuerda, el objetivo en una nueva posición. ;)
 
 ## Introducción a las animaciones.
 
