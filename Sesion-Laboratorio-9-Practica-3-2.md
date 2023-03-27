@@ -116,19 +116,20 @@ Prueba el ejemplo **6** de la [Sesión 7: HTML (2)](https://github.com/jesusgpa/
 
 ### Si has pensado en añadir sonidos 
 
-Estos son los **sonidos del rebote** de la pelota en la raqueta y en las paredes en el juego original del **PONG** por si los quieres utilizar para hacer pruebas:
+Estos son algunos **sonidos del rebote** de una pelota en la raqueta y en las paredes en el juego original del **PONG** por si los quieres utilizar para hacer pruebas:
 
 * [Pong-raqueta.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/pong-raqueta.mp3)
 * [Pong-rebote.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/pong-rebote.mp3)
 * [Pong-tanto.mp3](https://github.com/Obijuan/2019-2020-CSAAI-Practicas/raw/master/P3/L9/pong-tanto.mp3)
 
 
+## Resumen de tareas 
 
-## Resumen de tareas a realizar
-
-- [ ] Haz los ejercicios del 3 al 6 propuestos en esta sesión (L9). Súbelos con los nombres que quieras al directorio P3/L9
-- [ ] Piensa cómo podrías implementar los ladrillos
-
+- [ ] Plantea el canvas inicial.
+- [ ] Añade los primeros elementos.
+- [ ] Implementa una física de movimiento básica.
+- [ ] Posiciona el objetivo de manera aleatoria en el campo de tiro.
+- [ ] ¿Has pensado en añadir sonidos?
 
 ## Conclusiones
 
