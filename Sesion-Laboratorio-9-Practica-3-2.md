@@ -86,7 +86,7 @@ Vamos a necesitar un canvas donde empezar colocar los elementos, y para eso nece
 
 Y algo de CSS.
 
-
+```css
 /* 
 Estilos para el campo de tiro
 */  
@@ -99,22 +99,15 @@ Estilos para el campo de tiro
   border-radius: 5px;
 }
 
-
+```
 
 
 ## ¡A practicar!
 
-Para guiarte en la práctica se proponen las siguientes actividades:
-
-### Ejercicio 1: Teclas
-
+Introducción a las animaciones.
 
 [Sesión 6 Animaciones](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-6-Animaciones)
 
-
-Prueba los ejemplos **4** y **5** de la [sesión 7: HTML (2)](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-7-HTML-Parte-2) sobre el manejo del teclado. 
-
-Súbelos a tu repositorio en la carpeta P3/S7
 
 ### Ejercicio 2: Sonidos
 
