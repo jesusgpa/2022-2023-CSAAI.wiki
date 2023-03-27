@@ -361,7 +361,9 @@ btnIniciar.onclick = () => {
 
 Ahora al pulsar Iniciar todo volverá al punto de partida.
 
-Recuerda, el objetivo en una nueva posición. ;)
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L09/Imagenes/tiro-parabolico-boton-inicio.gif)
+
+Recuerda, el objetivo debe estar en una nueva posición al volver a empezar. ;)
 
 ## Introducción a las animaciones.
 
