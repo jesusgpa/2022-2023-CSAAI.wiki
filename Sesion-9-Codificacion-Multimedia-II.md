@@ -263,7 +263,7 @@ El ojo humano tiene **fotoreceptores** que son sensibles a ondas electromagnégi
 
 A partir de la información recibida por estos receptores, nuestro cerebro crea los colores. 
 
-Por tanto, los colores que "vemos" en realidad son interpretaciones de estos **tres colores primerios**.
+Por tanto, los colores que "vemos" en realidad son interpretaciones de estos **tres colores primarios**.
 
 Esta característica hace que usando **combinaciones** de estos **tres colores** podamos **representar** todos los demás colores, donde el **negro** es la ausencia de color y el **blanco** los tres con la misma intensidad. 
 
