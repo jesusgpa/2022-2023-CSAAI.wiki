@@ -203,10 +203,49 @@ Puedes investigar un poco más sobre este tipo de transiciones en estos enlaces:
 
 Práctica con las diferentes opciones, y si quieres configura tu propia transformación.
 
+La otra propiedad es "backface-visibility", que se utiliza para esconder el reverso de la carta.
 
+Ahora tenemos que rotar las cartas en posición correcta, y para eso utilizamos el siguiente código:
+
+´´´css
+.card-back {
+    font-size: 28pt;
+    text-align: center;
+    line-height: 100px;
+    background: #FDF8E6;
+    transform: rotateY(180deg) rotateZ(50deg);
+    user-select: none;
+}
+
+.card.flipped .card-front {
+    transform: rotateY(180deg) rotateZ(50deg);
+}
+
+.card.flipped .card-back {
+    transform: rotateY(0) rotateZ(0);
+}
+´´´
+
+Es importante poner "user-select" a "none" porque no queremos que el texto se pueda seleccionar.
+
+Con esto conseguiremos rotar la carta 180 grados y ocultarla de nuestra vista.
+
+Después utilizaremos la clase de apoyo ".flipped" para rotar la carta de 0 a 180 y al contrario.
+
+Y estas mismas reglas aplicarán a todas las cartas del tablero, así que al descubrir todas las parejas, veremos todo el tablero al descubierto.
+
+### The Game
+
+En la próxima sesión comenzaremos con el juego, no te lo pierdas, o sí.
 
 ## ¡A practicar!
 
+* Empieza a montar la estructura.
+* Prueba diferentes fuentes.
+* Encuentra tu propia transformación.
+* Añade más cartas, con emojis diferentes.
+* Prueba a mostrar el mismo emoji para el reverso de todas las cartas en lugar de negro.
+* Prueba con diferentes colores para el reverso.
 
 
 ## Resumen de tareas recomendadas
