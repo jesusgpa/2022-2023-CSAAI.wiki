@@ -8,6 +8,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
+* [Elementos básicos de la práctica](#Elementos-básicos-de-la-practica)
 * [Resumen de tareas a recomendadas](#resumen-de-tareas-recomendadas)  
 * [Conclusiones](#conclusiones)
 * [Autores](#autores)
@@ -18,10 +19,58 @@
 
 Con esta práctica aumentaremos nuestros conocimientos de javascript y también mejoraremos la memoria.
 
+El juego consiste en dar vuelta a cada una de las cartas para tratar de encontrar la pareja correspondiente.
+
+Cuando encontramos la pareja correcta las cartas se quedan visibles.
+
+Pero si fallamos se vuelven a ocultar.
+
+El tiempo seguirá corriendo hasta que encontremos todas las parejas.
+
 En esta **animación** puedes ver cómo quedaría el juego terminado.
 
  ![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L10/Images/emparejando-cartas.gif)
 
+
+Si no te gusta la fruta no hay problema, puedes utilizar las imágenes que tú quieras.
+
+## Elementos básicos de la práctica
+
+Comenzaremos por montar la estructura en nuestro documento html.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Memory </title>
+
+        <link rel="stylesheet" href="memory.css" />
+        <script src="memory-game.js" defer></script>
+    </head>
+    <body>
+        <div class="game">
+            <div class="controles">
+                <button>Comenzar</button>
+                <div class="display">
+                    <div class="movimientos">0 movimientos</div>
+                    <div class="timer">tiempo: 0 sec</div>
+                </div>
+            </div>
+            <div class="grid-container">
+                <div class="tablero" grid-dimension="4"></div>
+                <div class="win">¡Has Ganado!</div>
+            </div>
+        </div>
+    </body>
+</html>
+
+```html
+
+* Fíjate como separamos html, css y javascript. Necesitarás otros dos ficheros que puedes guardar en la misma carpeta o en una carpeta de recursos.
+* Tendremos un contenedor para el juego el div "game". Que tiene dos partes bien diferenciadas, los controles y el tablero.
 
 
 ## ¡A practicar!
