@@ -71,6 +71,8 @@ Comenzaremos por montar la estructura en nuestro documento html.
 
 * Fíjate como separamos html, css y javascript. Necesitarás otros dos ficheros que puedes guardar en la misma carpeta o en una carpeta de recursos.
 * Tendremos un contenedor para el juego el div "game". Que tiene dos partes bien diferenciadas, los controles y el tablero.
+* Cada click para descubrir una carta cuenta como un movimiento, que se acumulará en el contador de movimientos.
+* Si te fijas, el div "tablero" tiene una atributo "grid-dimension" que tiene un valor inicial de 4. Esto nos permitirá definir las dimensiones mediante código javascript.
 
 
 ## ¡A practicar!
