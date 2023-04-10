@@ -217,15 +217,21 @@ Estudiaremos los **procesos involucrados** en la **captura** y **tratamiento bá
 
 La luz está compuesta por **ondas electromagnéticas**. 
 
-Como tales, tienen una **intensidad** (su amplitud) y una **frecuencia**, que al igual que con el sonido, sólo depende de la fuente y **NO** cambia al pasar de un medio a otro.
+Al comportarse como una onda, tienen una **intensidad** (su amplitud) y una **frecuencia**, que al igual que con el sonido, sólo depende de la fuente y **NO** cambia al pasar de un medio a otro.
 
-Esta frecuencia es una magnitud objetiva, que se puede **medir**. 
+Esta frecuencia es una magnitud objetiva, que se puede **medir**.
+
+![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-espectro-electromagnentico.png)
 
 A bajas frecuencias tenemos las **ondas de radio** que al incidir sobre materiales metálicos, hacen que los electrones se muevan.
 
 A frecuencias más altas, tenemos las **microondas**, que hacen vibrar las moléculas (y por eso lo podemos usar para calentar). 
 
-Si seguimos subiendo tenemos la **luz visible**, que la captan los **fotoreceptores** de los ojos de los animales.
+Si seguimos subiendo tenemos la **luz visible**, que es la porción de todo el espectro visible que el ser humano es capaz de ver.
+
+En concreto la franja comprendida entre los 380 nm y los 780 nm.
+
+Mediante los **fotoreceptores** situados en el ojo humano, somos capaces de percibir las diferentes longitudes de onda como un color diferente, lo veremos más adelante, la descomposición de la luz blanca en todas sus longitudes de onda mediante un prisma nos permite ver los colores que la componen.
 
 #### Propiedades: reflexión y refracción
 
