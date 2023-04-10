@@ -151,7 +151,7 @@ Vamos a ver que contiene el tablero para entender un poco mejor lo que vamos a h
 <div class="tablero" grid-dimension="4">
     <div class="card">
         <div class="card-front"></div>
-	<div class="card-back">🥔</div>
+	<div class="card-back">🍍</div>
     </div>
 </div>
 ```
