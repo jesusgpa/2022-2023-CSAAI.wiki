@@ -141,6 +141,41 @@ button {
 
 ```
 
+### Girando Cartas
+
+Necesitamos hacer algo más con nuestro css para crear el efecto girar las cartas.
+
+Vamos a ver que contiene el tablero para entender un poco mejor lo que vamos a hacer en css.
+
+```html
+<div class="tablero" grid-dimension="4">
+    <div class="card">
+        <div class="card-front"></div>
+	<div class="card-back">🥔</div>
+    </div>
+</div>
+```
+
+Cada carta está compuesta de tres elementos div:
+
+* Uno nos hace de contenedor.
+* El segundo para mostrar el frente que inicialmente estará vacío.
+* Y el tercero estará oculto y será el que contiene el emoji oculto en la carta.
+
+Para crear el efecto de dar vuelta a la carta vamos a utilizar la propiedad "transform".
+
+Vamos a darle dimensiones a la carta:
+
+´´´css
+.card {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+}
+´´´
+
+
 ## ¡A practicar!
 
 
