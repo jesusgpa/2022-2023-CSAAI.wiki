@@ -8,18 +8,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
-* [Los ladrillos](#los-ladrillos)  
-  * [Estructura de los ladrillos](#estructura-de-los-ladrillos)  
-  * [Construcción de la estructura inicial](#construcci%C3%B3n-de-la-estructura-inicial)  
-  * [Dibujo de los ladrillos](#dibujo-de-los-ladrillos)  
-  * [Detección de la colisión](#detecci%C3%B3n-de-la-colisi%C3%B3n)  
-* [Ejemplo 1: Creación y dibujo de los ladrillos](#ejemplo-1-creaci%C3%B3n-y-dibujo-de-los-ladrillos)  
-* [¡A practicar!](#a-practicar)
-  * [Ejercicio 1: Dibujo de los ladrillos](#ejercicio-1-dibujo-de-los-ladrillos)  
-  * [Ejercicio 2: Función de colisión con los ladrillos](#ejercicio-2-funci%C3%B3n-de-colisi%C3%B3n-con-los-ladrillos)  
-  * [Ejercicio 3: Retoques finales](#ejercicio-3-retoques-finales)
-  * [Ejercicio 4: Mejoras](#ejercicio-4-mejoras)  
-* [Resumen de tareas a realizar](#resumen-de-tareas-a-realizar)  
+* [Resumen de tareas a recomendadas](#resumen-de-tareas-recomendadas)  
 * [Conclusiones](#conclusiones)
 * [Autores](#autores)
 * [Licencia](#licencia)
@@ -39,7 +28,7 @@ En esta **animación** puedes ver cómo quedaría el juego terminado.
 
 
 
-## Resumen de tareas a realizar
+## Resumen de tareas recomendadas
 
 - [ ] Haz los ejercicios propuestos en esta sesión. 
 
