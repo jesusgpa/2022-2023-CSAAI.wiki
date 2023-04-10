@@ -207,7 +207,7 @@ La otra propiedad es "backface-visibility", que se utiliza para esconder el reve
 
 Ahora tenemos que rotar las cartas en posición correcta, y para eso utilizamos el siguiente código:
 
-´´´css
+```css
 .card-back {
     font-size: 28pt;
     text-align: center;
@@ -224,7 +224,7 @@ Ahora tenemos que rotar las cartas en posición correcta, y para eso utilizamos 
 .card.flipped .card-back {
     transform: rotateY(0) rotateZ(0);
 }
-´´´
+```
 
 Es importante poner "user-select" a "none" porque no queremos que el texto se pueda seleccionar.
 
