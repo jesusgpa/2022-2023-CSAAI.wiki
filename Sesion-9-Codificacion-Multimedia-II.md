@@ -227,7 +227,7 @@ A bajas frecuencias tenemos las **ondas de radio** que al incidir sobre material
 
 A frecuencias más altas, tenemos las **microondas**, que hacen vibrar las moléculas (y por eso lo podemos usar para calentar). 
 
-Si seguimos subiendo tenemos la **luz visible**, que es la porción de todo el espectro visible que el ser humano es capaz de ver.
+Si seguimos subiendo tenemos la **el espectro de luz visible**, que es la porción de todo el espectro visible que el ser humano es capaz de ver.
 
 En concreto la franja comprendida entre los 380 nm y los 780 nm.
 
