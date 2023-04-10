@@ -199,7 +199,7 @@ La transformación que estamos utilizando se llama cubic-bezier.
 Puedes investigar un poco más sobre este tipo de transiciones en estos enlaces:
 
 * ![easings.net](https://easings.net/)
-* ![cubic-bezier.com/#.17,.67,.83,.67](https://cubic-bezier.com/#.17,.67,.83,.67)
+* ![cubic-bezier.com](https://cubic-bezier.com/#.17,.67,.83,.67)
 
 Práctica con las diferentes opciones, y si quieres configura tu propia transformación.
 
