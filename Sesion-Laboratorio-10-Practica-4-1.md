@@ -36,6 +36,8 @@ Si no te gusta la fruta no hay problema, puedes utilizar las imágenes que tú q
 
 ## Elementos básicos de la práctica
 
+### HTML
+
 Comenzaremos por montar la estructura en nuestro documento html.
 
 ```html
@@ -73,6 +75,43 @@ Comenzaremos por montar la estructura en nuestro documento html.
 * Tendremos un contenedor para el juego el div "game". Que tiene dos partes bien diferenciadas, los controles y el tablero.
 * Cada click para descubrir una carta cuenta como un movimiento, que se acumulará en el contador de movimientos.
 * Si te fijas, el div "tablero" tiene una atributo "grid-dimension" que tiene un valor inicial de 4. Esto nos permitirá definir las dimensiones mediante código javascript.
+
+### Empezando siempre con estilo
+
+Vamos utilizar un tipo de fuente determinado para nuestra práctica.
+
+Y para eso vamos aprender a utilizar las fuentes de Google, porque solo utilizando bien las fuentes de un documento html podemos conseguir un diseño espectacular.
+
+Os animo a seleccionar vuestro tipo de fuente.
+
+Yo he seleccionado uno muy conocido, se llama ![Montserrat](https://fonts.google.com/specimen/Montserrat) a 40 pixels.
+
+Vamos a ver el proceso de descargar y utilizar estos archivos especiales con la tipografía.
+
+Lo primero es ir a la página y seleccionar un tamaño.
+
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L10/Images/google-fonts-montserrat.png)
+
+Y después le damos a descargar.
+
+La descarga consiste en un fichero zip que contiene todos los tipos disponibles, lo recomendable es descargar solo los que vamos a utilizar, pero para este ejercicio no pasa nada si los descargamos todos y luego escogemos el que vamos a utilizar.
+
+Descargamos un fichero .zip, al descomprimirlo tenemos una carpeta con el mismo nombre, Monserrat.
+
+Dentro de la carpeta static, encontramos el fichero que vamos a utilizar: Montserrat-Regular.ttf.
+
+Lo copiamos en la carpeta de nuestro proyecto y lo referenciamos dentro del documento css como se muestra a continuación.
+
+```css
+@font-face {
+    font-family: Montserrat;
+    src: url(./Montserrat-Regular.ttf);
+}
+
+/* Y así podremos hacer referencia al font-family Montserrat más adelante
+font-family: Montserrat;
+*/
+```
 
 
 ## ¡A practicar!
