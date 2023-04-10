@@ -166,14 +166,14 @@ Para crear el efecto de dar vuelta a la carta vamos a utilizar la propiedad "tra
 
 Vamos a darle dimensiones a la carta:
 
-´´´css
+```css
 .card {
     position: relative;
     width: 100px;
     height: 100px;
     cursor: pointer;
 }
-´´´
+```
 
 
 ## ¡A practicar!
