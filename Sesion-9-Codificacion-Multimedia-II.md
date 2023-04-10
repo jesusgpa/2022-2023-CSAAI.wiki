@@ -221,7 +221,7 @@ Al comportarse como una onda, tienen una **intensidad** (su amplitud) y una **fr
 
 Esta frecuencia es una magnitud objetiva, que se puede **medir**.
 
-![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/master/S09/Imagenes/video-espectro-electromagnentico.png)
+![](https://github.com/jesusgpa/2022-2023-CSAAI/S09/Imagenes/video-espectro-electromagnentico.png)
 
 A bajas frecuencias tenemos las **ondas de radio** que al incidir sobre materiales metálicos, hacen que los electrones se muevan.
 
