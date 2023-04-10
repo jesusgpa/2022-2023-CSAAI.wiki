@@ -164,7 +164,7 @@ Cada carta está compuesta de tres elementos div:
 
 Para crear el efecto de dar vuelta a la carta vamos a utilizar la propiedad "transform".
 
-Vamos a darle dimensiones a la carta:
+Vamos a darle dimensiones a la carta, y nos aseguramos de cambiar el puntero:
 
 ```css
 .card {
@@ -174,6 +174,35 @@ Vamos a darle dimensiones a la carta:
     cursor: pointer;
 }
 ```
+
+Para el frente y el reverso de la carta vamos a necesitar las siguientes reglas:
+
+```css
+.card-front,
+.card-back {
+    position: absolute;
+    border-radius: 5px;
+    width: 100%;
+    height: 100%;
+    background: #282A3A;
+    transition: transform .6s cubic-bezier(0.4, 0.0, 0.2, 1);
+    backface-visibility: hidden;
+}
+```
+
+Lo más importante del conjunto de reglas anterior son las dos últimas.
+
+Vamos a utilizar una transición sobre la propiedad de transformación para crear el efecto de animación al darle la vuelta a las cartas.
+
+La transformación que estamos utilizando se llama cubic-bezier.
+
+Puedes investigar un poco más sobre este tipo de transiciones en estos enlaces:
+
+* ![](https://easings.net/)
+* ![](https://cubic-bezier.com/#.17,.67,.83,.67)
+
+Práctica con las diferentes opciones, y si quieres configura tu propia transformación.
+
 
 
 ## ¡A practicar!
