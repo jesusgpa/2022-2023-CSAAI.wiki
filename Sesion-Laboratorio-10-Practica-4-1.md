@@ -113,6 +113,33 @@ font-family: Montserrat;
 */
 ```
 
+Además queremos centrar el tablero, así que añadimos la siguiente clase:
+
+```css
+.game {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+```
+
+Y añadimos un par de reglas más.
+
+La primera para mostrar el puntero diferente cuando pasamos sobre el botón con el puntero.
+
+Y la segunda para crear un estado desactivado, para poder desactivar el botón cuando comenzamos el juego.
+
+```css
+button {
+    cursor: pointer;
+}
+
+.disabled {
+    color: #757575;
+}
+
+```
 
 ## ¡A practicar!
 
