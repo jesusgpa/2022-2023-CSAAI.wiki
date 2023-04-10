@@ -215,9 +215,9 @@ Estudiaremos los **procesos involucrados** en la **captura** y **tratamiento bá
 
 ### Luz
 
-La luz son **ondas electromagnéticas**. 
+La luz está compuesta por **ondas electromagnéticas**. 
 
-Como tales, tienen una **intesidad** (su amplitud) y una **frecuencia**, que al igual que con el sonido, sólo depende de la fuente y **NO** cambia al pasar de un medio a otro.
+Como tales, tienen una **intensidad** (su amplitud) y una **frecuencia**, que al igual que con el sonido, sólo depende de la fuente y **NO** cambia al pasar de un medio a otro.
 
 Esta frecuencia es una magnitud objetiva, que se puede **medir**. 
 
