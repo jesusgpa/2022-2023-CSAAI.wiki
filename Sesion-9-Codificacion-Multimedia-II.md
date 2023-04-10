@@ -307,13 +307,13 @@ Al igual que sucedía con el audio digital, el **vídeo digital** son **NÚMEROS
 
 Y por tanto se usan los mismos **circuitos digitales** para su manipulación, transporte, almacenamiento y transmisión por internet. 
 
-Los **circuitos digitales** manejan números, y da igual de dónde procecen esos números, si representan señales de audio, de vídeo o datos.
+Los **circuitos digitales** manejan números, y da igual de dónde proceden esos números, si representan señales de audio, de vídeo o datos.
 
 El **esquema** de un **sistema digital de vídeo** aplicado a un **único pixel**, es el siguiente:
 
 ![](https://github.com/myTeachingURJC/2019-2020-CSAAI/raw/master/S09/video-07.png)
 
-Para cada pixel tenemos **tres señales analógicas** que se corresponden con las intensidades de los tres colores primerios. 
+Para cada pixel tenemos **tres señales analógicas** que se corresponden con las intensidades de los tres colores primarios. 
 
 Estas señales se **convierten a números** usando los conversores A/D y los tres canales se combinan en uno único mediante un **multiplexor**. 
 
