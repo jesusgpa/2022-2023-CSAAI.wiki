@@ -38,14 +38,15 @@
 
 * [L8: Mis primeras animaciones](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-8-Practica-3-1)
 * [L9: La receta para empezar](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-9-Practica-3-2) 
-<!-- * [L10: Destruyendo ladrillos](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-10-Practica-3-3)
+<!-- * [L10: Destruyendo ladrillos](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-10-Practica-3-3) -->
 
-## Práctica 4: Procesado de imagen
+## Práctica 4: The Memory Games
 
+[L10: Memory](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-10-Practica-4-1)
+
+## Práctica 5: Simulando la red
+<!--
 * [L11: Manipulación de imágenes](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-11-Practica-4-1)
-
-## Práctica 5: Vídeo
-
 * [L12: Realizador de TV](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-12-Practica-5-1)
 * L13: Laboratorio / Tutorías
 -->
