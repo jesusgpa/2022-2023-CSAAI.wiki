@@ -67,7 +67,7 @@ Comenzaremos por montar la estructura en nuestro documento html.
     </body>
 </html>
 
-```html
+```
 
 * Fíjate como separamos html, css y javascript. Necesitarás otros dos ficheros que puedes guardar en la misma carpeta o en una carpeta de recursos.
 * Tendremos un contenedor para el juego el div "game". Que tiene dos partes bien diferenciadas, los controles y el tablero.
