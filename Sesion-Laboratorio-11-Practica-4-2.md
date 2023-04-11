@@ -78,7 +78,6 @@ const generateGame = () => {
 
     selectors.board.replaceWith(parser.querySelector('.board'))
 }
-
 ```
 
 
