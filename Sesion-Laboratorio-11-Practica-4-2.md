@@ -322,6 +322,8 @@ Ahora tu tablero de juego se debería parecer más a esto:
 
 ![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L11/Images/memory-02.png)
 
+Aunque cuando hacemos clic en las cartas no pasa nada, eso es porque nos queda cosas por hacer, como añadir eventos.
+
 ## Eventos
 
 Ha llegado el momento de añadir la funcionalidad para empezar a jugar.
@@ -401,7 +403,11 @@ Cuando giramos una carta tenemos que hacer unas cuantas comprobaciones para cons
 * Llevar el contador total de giros o movimientos
 * Si el juego no está iniciado, iniciarlo, esto pondrá en marcha el contador
 * Mientras que no tengamos una pareja de cartas girada podemos seguir girando cartas
+* Cuando tenemos una pareja de cartas girada, comprobamos si es un match
+* Si es un match, las dejaremos giradas
+* Pero si no hemos acertado, esperamos un segundo y volvemos a ocultar las cartas con *flipBackCards()*
 
+Así es como quedaría nuestra función flipCard:
 
 ```js
 const flipCard = card => {
@@ -445,19 +451,31 @@ const flipCard = card => {
 }
 ```
 
+Si no hemos acertado, giramos otra vez las cartas para que se queden ocultas.
+
+Y ponemos el contador de pareja a cero.
 
 ```js
 const flipBackCards = () => {
+    // Seleccionamos las cartas que no han sido emparejadas
+    // y quitamos la clase de giro
     document.querySelectorAll('.card:not(.matched)').forEach(card => {
         card.classList.remove('flipped')
     })
-
+    // Ponemos el contado de parejas de cartas a cero
     state.flippedCards = 0
 }
 ```
 
+Te habrás dado cuenta ya de que cuando giramos todas las parejas no pasa nada, eso es porque no estamos detectando el estado final en el juego.
+
+Vamos a ver como solucionarlo.
+
 ### ¡He vuelto a ganar!
 
+A todos nos gusta ganar, y cuando pasa queremos saberlo.
+
+Por eso necesitamos añadir una condición extra para detectar el estado de final de juego y mostrar el mensaje correspondiente al jugador.
 
 ```js
     // Antes de terminar, comprobamos si quedan cartas por girar
@@ -481,7 +499,7 @@ const flipBackCards = () => {
     }
 ```
 
-Debemos añadir esta condición a *flipCard()* que quedará así.
+Para eso debemos añadir la condición anterior a *flipCard()* que quedará así.
 
 ```js
 const flipCard = card => {
@@ -545,9 +563,20 @@ const flipCard = card => {
 }
 ```
 
+Ahora cuando terminamos el tablero se gira y nos muestra el resultado.
+
+Así es como se verá.
 
 ![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L11/Images/memory-03.png)
 
+
+Y con esto hemos llegado al casi al final.
+
+Ya tienes todo lo necesario para montar tu Memory Game y personalizarlo.
+
+Recuerda que para la práctica es necesario incluir algún detalle más al funcionamiento.
+
+Pero estoy seguro de que no te llevará mucho tiempo completarlo, la clave puede estar en el trabajo que has hecho en prácticas anteriores y los apuntes.
 
 ## ¡A practicar!
 
