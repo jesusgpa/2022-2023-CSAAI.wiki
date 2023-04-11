@@ -99,6 +99,7 @@ const generateGame = () => {
 ```
 Vamos a ver paso a paso qué hace generateGame().
 
+* Obtenemos las dimensiones del atributo que hemos definido en el div *tablero*.
 * Lo primero es asegurarnos de que las dimensiones es un número par.
 * Después creamos el array de emojis, para el ejemplo estamos utilizando frutas, pero puedes utilizar los emojis que quieras mientras sean diferentes.
 * Procura el número de emojis sea suficiente para poder elegir un subconjunto diferente cada vez que se inicia el juego.
