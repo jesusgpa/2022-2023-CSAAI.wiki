@@ -44,6 +44,10 @@
 
 * [L10: Memory](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-10-Practica-4-1)
 
+<!--
+* [L11: The Memory, el juego](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-11-Practica-4-2)
+-->
+
 ## Práctica 5: Simulando la red
 <!--
 * [L11: Manipulación de imágenes](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-11-Practica-4-1)
