@@ -105,6 +105,8 @@ Vamos a ver paso a paso qué hace generateGame().
 
 A continuación elegimos un conjunto de emojis al azar para formar las parejas con *pickRandom()*.
 
+Que es la función que puedes ver a continuación:
+
 ```js
 const pickRandom = (array, items) => {
     const clonedArray = [...array] // La sintaxis de tres puntos nos sirve para hacer una copia del array
@@ -125,7 +127,29 @@ const pickRandom = (array, items) => {
     return randomPicks
 }
 ```
+Después nos aseguramos de que las parejas están descolocadas utilizando la función *shuffle()*. 
 
+Que está basado en un algoritmo clásico de intercambio de posiciones en un array.
+
+```js
+const shuffle = array => {
+    const clonedArray = [...array]
+
+    // Intercambiamos las posiciones de los emojis al azar para desorganizar el array
+    // así nos aseguramos de que las parejas de emojis no están consecutivas.
+    // Para conseguirlo utilizamos un algoritmo clásico de intercambio y nos apoyamos
+    // en una variable auxiliar.
+    for (let index = clonedArray.length - 1; index > 0; index--) {
+        const randomIndex = Math.floor(Math.random() * (index + 1))
+        const original = clonedArray[index]
+
+        clonedArray[index] = clonedArray[randomIndex]
+        clonedArray[randomIndex] = original
+    }
+
+    return clonedArray
+}
+```
 
 [DomParser](https://developer.mozilla.org/es/docs/Web/API/DOMParser)
 
