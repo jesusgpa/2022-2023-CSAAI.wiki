@@ -75,7 +75,8 @@ const generateGame = () => {
     // están desordenadas.
     const items = shuffle([...picks, ...picks])
     
-    //-- Vamos a utilizar una función de mapeo para generar todas las cartas en función de las dimensiones
+    //-- Vamos a utilizar una función de mapeo para generar 
+    //  todas las cartas en función de las dimensiones
     const cards = `
         <div class="tablero" style="grid-template-columns: repeat(${dimensions}, auto)">
             ${items.map(item => `
