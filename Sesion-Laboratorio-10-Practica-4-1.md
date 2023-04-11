@@ -84,7 +84,7 @@ Y para eso vamos aprender a utilizar las fuentes de Google, porque solo utilizan
 
 Os animo a seleccionar vuestro tipo de fuente.
 
-Yo he seleccionado uno muy conocido, se llama ![Montserrat](https://fonts.google.com/specimen/Montserrat) a 40 pixels.
+Yo he seleccionado uno muy conocido, se llama [Montserrat](https://fonts.google.com/specimen/Montserrat) a 40 pixels.
 
 Vamos a ver el proceso de descargar y utilizar estos archivos especiales con la tipografía.
 
