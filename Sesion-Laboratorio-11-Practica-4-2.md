@@ -109,8 +109,10 @@ Que es la función que puedes ver a continuación:
 
 ```js
 const pickRandom = (array, items) => {
-    const clonedArray = [...array] // La sintaxis de tres puntos nos sirve para hacer una copia del array
-    const randomPicks = [] // Random picks va almacenar la selección al azar de emojis
+    // La sintaxis de tres puntos nos sirve para hacer una copia del array
+    const clonedArray = [...array]
+    // Random picks va almacenar la selección al azar de emojis
+    const randomPicks = [] 
 
     for (let index = 0; index < items; index++) {
         const randomIndex = Math.floor(Math.random() * clonedArray.length)
