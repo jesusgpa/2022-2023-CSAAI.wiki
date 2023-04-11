@@ -170,7 +170,155 @@ Pero si miramos el código, veremos que son cartas diferentes y desorganizadas.
 
 ![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L11/Images/memory-01.png)
 
-Ya tenemos listo el tablero de juego.
+Ya tenemos listo el tablero de juego ¿No?
+
+## Extra CSS
+
+En la sesión anterior ya vimos lo básico para crear el efecto de girar las cartas.
+
+
+Así que vamos a aplicar el mismo concepto al tablero, y de paso organizar un poco las cartas para trabajar mejor.
+
+Algunas notas importantes antes de que pegues los estilos en tu fichero css.
+
+* He comentado los gradientes del fondo y el tablero para que no distraigan, pero los he dejado por si los quieres utilizar.
+* He asignado el mismo tipo de fuente a todo el documento, yo he elegido Montserrat, pero tú puedes elegir cualquier otra.
+* Asegurate de que tus clases coinciden en tus documentos html, css y javascript.
+
+```css
+@font-face {
+    font-family: Montserrat;
+    src: url(./Montserrat-Regular.ttf);
+}
+
+html {
+    width: 100%;
+    height: 100%;
+    /* background: linear-gradient(325deg,  #6f00fc 0%,#fc7900 50%,#fcc700 100%); */
+    font-family: Montserrat;
+}
+
+.game {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.controls {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+button {
+    background: #282A3A;
+    color: #FFF;
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: 0;
+    cursor: pointer;
+    font-family: Fredoka;
+    font-size: 18pt;
+}
+
+.disabled {
+    color: #757575;
+}
+
+.display {
+    color: #282A3A;
+    font-size: 14pt;
+}
+
+.grid-container {
+    position: relative;
+}
+
+.tablero,
+.win {
+    border-radius: 5px;
+    box-shadow: 0 25px 50px rgb(33 33 33 / 25%);
+    /* background: linear-gradient(135deg,  #6f00fc 0%,#fc7900 50%,#fcc700 100%); */
+    transition: transform .6s cubic-bezier(0.4, 0.0, 0.2, 1);
+    backface-visibility: hidden;
+}
+
+.tablero {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    grid-gap: 20px;
+}
+
+.grid-container.flipped .tablero {
+    transform: rotateY(180deg) rotateZ(50deg);
+}
+
+.grid-container.flipped .win {
+    transform: rotateY(0) rotateZ(0);
+}
+
+.card {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+}
+
+.card-front,
+.card-back {
+    position: absolute;
+    border-radius: 5px;
+    width: 100%;
+    height: 100%;
+    background: #282A3A;
+    transition: transform .6s cubic-bezier(0.4, 0.0, 0.2, 1);
+    backface-visibility: hidden;
+}
+
+.card-back {
+    font-size: 28pt;
+    text-align: center;
+    line-height: 100px;
+    background: #FDF8E6;
+    transform: rotateY(180deg) rotateZ(50deg);
+    user-select: none;
+}
+
+.card.flipped .card-front {
+    transform: rotateY(180deg) rotateZ(50deg);
+}
+
+.card.flipped .card-back {
+    transform: rotateY(0) rotateZ(0);
+}
+
+.win {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    background: #FDF8E6;
+    transform: rotateY(180deg) rotateZ(50deg);
+}
+
+.win-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 21pt;
+    color: #282A3A;
+}
+
+.highlight {
+    color: #6f00fc;
+}
+```
+
 
 ## Eventos
 
@@ -245,27 +393,49 @@ const startGame = () => {
 
 ### Girando cartas con *flipCard()*
 
+Cuando giramos una carta tenemos que hacer unas cuantas comprobaciones para conseguir la lógica del juego.
+
+* Llevar un contador de pareja de cartas giradas.
+* Llevar el contador total de giros o movimientos
+* Si el juego no está iniciado, iniciarlo, esto pondrá en marcha el contador
+* Mientras que no tengamos una pareja de cartas girada podemos seguir girando cartas
+
+
 ```js
 const flipCard = card => {
+    // Sumamos uno al contador de cartas giradas
     state.flippedCards++
+    // Sumamos uno al contador general de movimientos
     state.totalFlips++
 
+    // Si el juego no estaba iniciado, lo iniciamos
     if (!state.gameStarted) {
         startGame()
     }
 
+    // Si no tenemos la pareja de cartas girada
+    // Giramos la carta añadiendo la clase correspondiente
     if (state.flippedCards <= 2) {
         card.classList.add('flipped')
     }
 
+    // Si ya tenemos una pareja de cartas girada tenemos que comprobar
     if (state.flippedCards === 2) {
+        // Seleccionamos las cartas que están giradas
+        // y descartamos las que están emparejadas
         const flippedCards = document.querySelectorAll('.flipped:not(.matched)')
 
+        // Si las cartas coinciden las marcamos como pareja 
+        // añadiendo la clase correspondiente
         if (flippedCards[0].innerText === flippedCards[1].innerText) {
             flippedCards[0].classList.add('matched')
             flippedCards[1].classList.add('matched')
         }
 
+        // Arrancamos un temporizador que comprobará si tiene
+        // que volver a girar las cartas porque no hemos acertado
+        // o las deja giradas porque ha sido un match
+        // y para eso llamamos a la función flipBackCards()
         setTimeout(() => {
             flipBackCards()
         }, 1000)
@@ -284,14 +454,18 @@ const flipBackCards = () => {
 }
 ```
 
-### ¿He ganado?
+### ¡He vuelto a ganar!
 
 
 ```js
-    // Cuando no quedan cartas por girar hemos ganado
+    // Antes de terminar, comprobamos si quedan cartas por girar
+    // porque cuando no quedan cartas por girar hemos ganado
+    // y se lo tenemos que mostrar al jugador
     if (!document.querySelectorAll('.card:not(.flipped)').length) {
         setTimeout(() => {
+            // Le damos la vuelta al tablero
             selectors.gridContainer.classList.add('flipped')
+            // Le mostramos las estadísticas del juego
             selectors.win.innerHTML = `
                 <span class="win-text">
                     ¡Has ganado!<br />
@@ -299,7 +473,7 @@ const flipBackCards = () => {
                     en un tiempo de <span class="highlight">${state.totalTime}</span> segundos
                 </span>
             `
-
+            // Paramos el loop porque el juego ha terminado
             clearInterval(state.loop)
         }, 1000)
     }
@@ -308,7 +482,65 @@ const flipBackCards = () => {
 Debemos añadir esta condición a *flipCard()* que quedará así.
 
 ```js
+const flipCard = card => {
+    // Sumamos uno al contador de cartas giradas
+    state.flippedCards++
+    // Sumamos uno al contador general de movimientos
+    state.totalFlips++
 
+    // Si el juego no estaba iniciado, lo iniciamos
+    if (!state.gameStarted) {
+        startGame()
+    }
+
+    // Si no tenemos la pareja de cartas girada
+    // Giramos la carta añadiendo la clase correspondiente
+    if (state.flippedCards <= 2) {
+        card.classList.add('flipped')
+    }
+
+    // Si ya tenemos una pareja de cartas girada tenemos que comprobar
+    if (state.flippedCards === 2) {
+        // Seleccionamos las cartas que están giradas
+        // y descartamos las que están emparejadas
+        const flippedCards = document.querySelectorAll('.flipped:not(.matched)')
+
+        // Si las cartas coinciden las marcamos como pareja 
+        // añadiendo la clase correspondiente
+        if (flippedCards[0].innerText === flippedCards[1].innerText) {
+            flippedCards[0].classList.add('matched')
+            flippedCards[1].classList.add('matched')
+        }
+
+        // Arrancamos un temporizador que comprobará si tiene
+        // que volver a girar las cartas porque no hemos acertado
+        // o las deja giradas porque ha sido un match
+        // y para eso llamamos a la función flipBackCards()
+        setTimeout(() => {
+            flipBackCards()
+        }, 1000)
+    }
+
+    // Antes de terminar, comprobamos si quedan cartas por girar
+    // porque cuando no quedan cartas por girar hemos ganado
+    // y se lo tenemos que mostrar al jugador
+    if (!document.querySelectorAll('.card:not(.flipped)').length) {
+        setTimeout(() => {
+            // Le damos la vuelta al tablero
+            selectors.gridContainer.classList.add('flipped')
+            // Le mostramos las estadísticas del juego
+            selectors.win.innerHTML = `
+                <span class="win-text">
+                    ¡Has ganado!<br />
+                    con <span class="highlight">${state.totalFlips}</span> movimientos<br />
+                    en un tiempo de <span class="highlight">${state.totalTime}</span> segundos
+                </span>
+            `
+            // Paramos el loop porque el juego ha terminado
+            clearInterval(state.loop)
+        }, 1000)
+    }
+}
 ```
 
 
