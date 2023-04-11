@@ -218,6 +218,98 @@ Dentro de *attachEventListeners()* llamaremos a diferentes funciones en función
 * flipCard. Para voltear la carta si está oculta.
 * startGame. Para comenzar con el juego si el botón no está deshabilitado.
 
+### Comenzamos el juego con *startGame()*
+
+Necesitamos esta función para poner el juego en el estado de inicio y arrancar el cronómetro.
+
+Una vez iniciado el bucle de juego con [setInterval()](https://developer.mozilla.org/es/docs/Web/API/setInterval), esto nos permite actualizar el display dentro del bucle a cada segundo.
+
+```js
+const startGame = () => {
+    // Iniciamos el estado de juego
+    state.gameStarted = true
+    // Desactivamos el botón de comenzar
+    selectors.comenzar.classList.add('disabled')
+
+    // Comenzamos el bucle de juego
+    // Cada segundo vamos actualizando el display de tiempo transcurrido
+    // y movimientos
+    state.loop = setInterval(() => {
+        state.totalTime++
+
+        selectors.movimientos.innerText = `${state.totalFlips} movimientos`
+        selectors.timer.innerText = `tiempo: ${state.totalTime} sec`
+    }, 1000)
+}
+```
+
+### Girando cartas con *flipCard()*
+
+```js
+const flipCard = card => {
+    state.flippedCards++
+    state.totalFlips++
+
+    if (!state.gameStarted) {
+        startGame()
+    }
+
+    if (state.flippedCards <= 2) {
+        card.classList.add('flipped')
+    }
+
+    if (state.flippedCards === 2) {
+        const flippedCards = document.querySelectorAll('.flipped:not(.matched)')
+
+        if (flippedCards[0].innerText === flippedCards[1].innerText) {
+            flippedCards[0].classList.add('matched')
+            flippedCards[1].classList.add('matched')
+        }
+
+        setTimeout(() => {
+            flipBackCards()
+        }, 1000)
+    }
+}
+```
+
+
+```js
+const flipBackCards = () => {
+    document.querySelectorAll('.card:not(.matched)').forEach(card => {
+        card.classList.remove('flipped')
+    })
+
+    state.flippedCards = 0
+}
+```
+
+### ¿He ganado?
+
+
+```js
+    // Cuando no quedan cartas por girar hemos ganado
+    if (!document.querySelectorAll('.card:not(.flipped)').length) {
+        setTimeout(() => {
+            selectors.gridContainer.classList.add('flipped')
+            selectors.win.innerHTML = `
+                <span class="win-text">
+                    ¡Has ganado!<br />
+                    con <span class="highlight">${state.totalFlips}</span> movimientos<br />
+                    en un tiempo de <span class="highlight">${state.totalTime}</span> segundos
+                </span>
+            `
+
+            clearInterval(state.loop)
+        }, 1000)
+    }
+```
+
+Debemos añadir esta condición a *flipCard()* que quedará así.
+
+```js
+
+```
 
 
 ![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L11/Images/memory-02.png)
@@ -226,8 +318,6 @@ Dentro de *attachEventListeners()* llamaremos a diferentes funciones en función
 ## ¡A practicar!
 
 * Implementa paso a paso la lógica del juego.
-
-
 
 ## Resumen de tareas recomendadas
 
