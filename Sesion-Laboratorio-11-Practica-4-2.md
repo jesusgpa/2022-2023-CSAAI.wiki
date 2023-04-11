@@ -581,6 +581,7 @@ Pero estoy seguro de que no te llevará mucho tiempo completarlo, la clave puede
 ## ¡A practicar!
 
 * Implementa paso a paso la lógica del juego.
+* Piensa en como añadir la funcionalidad que falta para completar la práctica.
 
 ## Resumen de tareas recomendadas
 
