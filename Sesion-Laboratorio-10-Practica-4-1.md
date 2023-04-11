@@ -252,7 +252,7 @@ En la próxima sesión comenzaremos con el juego, no te lo pierdas, o sí.
 
 - [ ] Haz los ejercicios propuestos en esta sesión. 
 
-No olvides subir todas las pruebas que hagas al repo, en la carpeta P3. 
+No olvides subir todas las pruebas que hagas al repo, en la carpeta P4. 
 
 Aunque sean pruebas temporales que luego no formen parte del juego, súbelas. 
 
