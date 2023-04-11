@@ -26,7 +26,7 @@ Como siempre empezaremos por encontrar los elementos dentro del documento, y def
 const selectors = {
     gridContainer: document.querySelector('.grid-container'),
     tablero: document.querySelector('.tablero'),
-    movimientos: document.querySelector('.moviemientos'),
+    movimientos: document.querySelector('.movimientos'),
     timer: document.querySelector('.timer'),
     comenzar: document.querySelector('button'),
     win: document.querySelector('.win')
@@ -174,24 +174,54 @@ Ya tenemos listo el tablero de juego.
 
 ## Eventos
 
+Ha llegado el momento de añadir la funcionalidad para empezar a jugar.
+
+Y para eso vamos a necesitar enlazar algunas funciones a determinados eventos.
+
+Como por ejemplo, hacer clic en un carta.
+
 ```js
 const attachEventListeners = () => {
     document.addEventListener('click', event => {
+        // Del evento disparado vamos a obtener alguna información útil
+        // Como el elemento que ha disparado el evento y el contenedor que lo contiene
         const eventTarget = event.target
         const eventParent = eventTarget.parentElement
 
+        // Cuando se trata de una carta que no está girada, le damos la vuelta para mostrarla
         if (eventTarget.className.includes('card') && !eventParent.className.includes('flipped')) {
             flipCard(eventParent)
+        // Pero si lo que ha pasado es un clic en el botón de comenzar lo que hacemos es
+        // empezar el juego
         } else if (eventTarget.nodeName === 'BUTTON' && !eventTarget.className.includes('disabled')) {
             startGame()
         }
     })
 }
 
+// Generamos el juego
 generateGame()
+
+// Asignamos las funciones de callback para determinados eventos
 attachEventListeners()
 
 ```
+
+Cuando generamos código de manera dinámica para inyectarlo en el documento, nos tenemos que asegurar de que enlazamos la funcionalidad a los eventos una vez hemos añadido los elementos y no antes.
+
+Pero una vez que el juego está generado con *generateGame()*.
+
+Es el momento de enlazar las funciones a los eventos, y para eso utilizamos una única función *attachEventListeners()*.
+
+Dentro de *attachEventListeners()* llamaremos a diferentes funciones en función del origen del evento.
+
+* flipCard. Para voltear la carta si está oculta.
+* startGame. Para comenzar con el juego si el botón no está deshabilitado.
+
+
+
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L11/Images/memory-02.png)
+
 
 ## ¡A practicar!
 
