@@ -154,7 +154,25 @@ const shuffle = array => {
 }
 ```
 
-[DomParser](https://developer.mozilla.org/es/docs/Web/API/DOMParser)
+Por último, ahora que hemos elegido el subconjunto de emojis que queremos utilizar, y hemos desordenado las parejas.
+
+Vamos a generar el código para cada carta y a inyectarlo dentro del tablero.
+
+Para eso utilizamos una función de mapeo que nos producirá una cadena con el código para el tablero.
+
+Antes de inyectar el código lo tenemos que traducir a código html, así nos aseguramos de añadir nuevo código al documento sin problemas, para eso utilizaremos [DomParser](https://developer.mozilla.org/es/docs/Web/API/DOMParser).
+
+Una vez listo, añadimos las cartas al documento.
+
+Lo que veremos serán todas las cartas una a continuación de otra y volteadas.
+
+Pero si miramos el código, veremos que son cartas diferentes y desorganizadas.
+
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L11/Images/memory-01.png)
+
+Ya tenemos listo el tablero de juego.
+
+
 
 ## ¡A practicar!
 
