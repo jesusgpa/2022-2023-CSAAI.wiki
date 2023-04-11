@@ -318,7 +318,9 @@ button {
     color: #6f00fc;
 }
 ```
+Ahora tu tablero de juego se debería parecer más a esto:
 
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L11/Images/memory-02.png)
 
 ## Eventos
 
@@ -544,7 +546,7 @@ const flipCard = card => {
 ```
 
 
-![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L11/Images/memory-02.png)
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L11/Images/memory-03.png)
 
 
 ## ¡A practicar!
