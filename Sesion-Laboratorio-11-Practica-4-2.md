@@ -218,7 +218,7 @@ button {
     padding: 10px 20px;
     border: 0;
     cursor: pointer;
-    font-family: Fredoka;
+    font-family: Montserrat;
     font-size: 18pt;
 }
 
