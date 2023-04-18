@@ -1,4 +1,4 @@
-# Sesión Laboratorio 11: Práctica 5-1
+# Sesión Laboratorio 12: Práctica 5-1
 
 * **Tiempo**: 2h
 * **Fecha**: Jueves, 20 de Abril de 2023
