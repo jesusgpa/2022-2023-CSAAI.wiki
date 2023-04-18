@@ -47,6 +47,11 @@
 * [L11: The Memory, el juego](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-11-Practica-4-2)
 
 ## Práctica 5: Simulando la red
+
+<!--
+* [Simulando la red](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-12-Practica-5-1)
+-->
+
 <!--
 * [L11: Manipulación de imágenes](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-11-Practica-4-1)
 * [L12: Realizador de TV](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-12-Practica-5-1)
