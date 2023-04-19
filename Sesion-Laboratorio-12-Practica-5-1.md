@@ -254,6 +254,15 @@ Sólo cuando se ha **terminado de cargar**, se ejecuta su función de retrollama
 
 ¡Ya lo tenemos todo listo para empezar a manipularla! 
 
+### Extra 
+
+Si te quieres librar del dichoso mensaje de favicon no encontrado puedes utilizar este:
+[URJC favicon](https://online.urjc.es/es/component/content/article/138-identidad-visual-corporativa/612-favicon)
+
+Y colocarlo en tus proyectos.
+
+Ya sabes, todo suma ;)
+
 ## Ejemplo 2: Accediendo a los píxeles de la imagen
 
 Las **imágenes** están formadas por unos puntitos muy pequeños, llamados [píxeles](https://es.wikipedia.org/wiki/P%C3%ADxel). 
