@@ -701,66 +701,34 @@ Luego hay que asignar este valor a los tres canales (para que todos tengan el mi
 
 ## ¡A practicar!
 
-Para orientarte en la realización de la práctica haz los siguientes ejercicios:
+Si no lo has hecho ya, practica con los ejercicios propuestos en esta sesión.
 
-### Ejercicio 1
+Con esto ya tendrás una versión mínima de la aplicación de filtrado que utilizaremos para simular la red. 
 
-Haz los 5 ejemplos mostrados en esta sesión. 
+Da los últimos retoques añadiendo estilo y dejando la interfaz un poco más bonita.
 
-Estudia y asimila el código, para comprender cómo funciona. 
+## Resumen de tareas propuestas
 
-Guardalos en tu repositorio de prácticas, en la carpeta P4/L11
-
-### Ejercicio 2
-
-Implementa una **función de filtrado** usando los **tres umbrales de colores**: Rojo, verde y azul obtenidos de los deslizadores. 
-
-Al llamar a esta función se obtienen primero los valores de los umbrales de los deslizadores y se aplican a la imagen original. 
-
-Configura las funciones de retrollamada de los tres deslizadores para invocar a esta función.
-
-Parte del Ejemplo 5, donde se ha implementando un umbral sólo para el color rojo
-
-### Ejercicio 3
-
-Implementa los **botones** para la selección de los filtro **Gris** y de **Color**. 
-
-Cada vez que se apriete alguno de ellos se activará la función de filtrado correspondiente y se indicará en una **variable de estado** cuál es el filtro activo. 
-
-El movimiento de los deslizadores invocará sus funciones de retrollamada que llaman al filtro de color (Ejercicio 2). 
-
-En este filtro primero se comprueba si el filtro activo es el de color. 
-
-En caso de ser así se procede a filtrar por colores. 
-
-De lo contrario se ignora.
-
-Todavía no tienes implementado el filtro de grises, sólo el de colores. 
-
-Pero ahora sólo funcionará cuando tengas pulsado el botón de selección del filtro de color. 
-
-Al apretar el de Gris y luego dar a los deslizadores no tendrán efecto.
-
-### Ejercicio 4
-
-Implementa ahora el filtro de grises.
-
-### Ejercicio 5
-
-Con esto ya tendrás una versión mínima de la aplicación de filtrado. 
-
-Da los últimos retoques añadiendo estilo y dejando la interfaz un poco más bonita, y añadiendo mejoras opcionalmente.
-
-## Resumen de tareas a realizar
-
-- [ ] Implementa los ejemplos 1 - 5 de esta sesión y guárdalos en la carpeta P4/L11
-- [ ] Haz el ejercicio 2: Filtro de umbral de colores
-- [ ] Haz el ejercicio 3: Selección del filtro activo
-- [ ] Haz el ejercicio 4: Implementación del filtro de grises
-- [ ] Haz el ejercicio 5: Termina la práctica e implementa mejoras opcionalmente
+- [ ] Implementa los ejemplos 1 - 5 de esta sesión y guárdalos en la carpeta P5
 
 ## Conclusiones
 
-Al terminar esta práctica ya sabrás cómo **procesar imágenes desde Javascrip**. 
+Al terminar esta práctica ya sabrás cómo **procesar imágenes con Javascript**. 
 
 Y ya podrás poner en práctica los conocimientos adquiridos en otras asignaturas sobre filtrado de imágenes.
+
+Ahora ya los puedes utilizar también para simular tu red.
+
+# Autor
+
+ [Jesús Parrado Alameda](https://github.com/jesusgpa) (jesusgpa)
+
+![](https://github.com/jesusgpa/2021-2022-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/logos-urjc-gsyc-peloto-jderobot.png)
+# Creditos
+* Creado a partir del contenido generado por el profesor [Jose María Cañas](https://gsyc.urjc.es/jmplaza/)
+* Creado a partir del contenido generado por el profesor [Juan Gonzalez-Gomez](https://github.com/Obijuan)
+# Licencia
+![](https://github.com/jesusgpa/2021-2022-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/attribution-share-alike-creative-commons-license.png)
+# Enlaces
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
