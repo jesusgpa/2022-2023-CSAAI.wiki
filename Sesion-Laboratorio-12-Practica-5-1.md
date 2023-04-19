@@ -5,13 +5,13 @@
 * **Objetivos de la sesión**:
   * Presentar la práctica 5
   * Aprender a acceder a los píxeles de las imágenes
-  * Hacer nuestro primer filtro
-  * Usar los deslizadores para introducir umbrales
+  * Utilizar los filtros de imágenes para simular el tráfico en la red
+  * Usar los deslizadores para simular los umbrales de carga en los nodos
 
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
-* [Enunciado de la práctica 4 (ESPECIFICACIONES)](#enunciado-de-la-pr%C3%A1ctica-4-especificaciones)  
+* [Enunciado de la práctica 5 (ESPECIFICACIONES)](#enunciado-de-la-pr%C3%A1ctica-4-especificaciones)  
   * [Mejoras](#mejoras)  
 * [Manipulación de imágenes y seguridad](#manipulaci%C3%B3n-de-im%C3%A1genes-y-seguridad)  
 * [Ejemplo 1: Copiando una imagen al canvas](#ejemplo-1-copiando-una-imagen-al-canvas)  
@@ -30,23 +30,27 @@
 
 ## Introducción
 
-En esta práctica aprenderemos los **fundamentos** para **manipular imágenes** en las **aplicaciones WEB**. 
+En esta práctica vamos a utilizar los **fundamentos** para **manipular imágenes** en las **aplicaciones WEB** y a utilizarlos para simular el tráfico en la red. 
 
-Implementaremos **filtros** muy sencillos, como ejemplo de cómo se implementan las manipulaciones. 
+Utilizaremos técnicas de **filtros** de imagen, que nos van a servir para simular como sería enviar paquetes a través de la red, y cómo afectaría al envío de los paquetes los cambios en la congestión de la red. 
 
-Se da por supuesto que el estudiante ya conoce la teoría sobre los filtros digitales de imágenes, y no es el objetivo de esta asignatura explicarlos, pero sí enseñar cómo implementarlos.
+Vamos a aprovechar vuestros conocimientos sobre los filtros digitales de imágenes, y los vamos a poner en práctica.
 
 Ya sabemos cómo hacer dibujos en el **canvas**. 
 
-Ahora practicaremos leyendo el canvas como una imagen y aplicando filtros.
+Ahora practicaremos leyendo el canvas como una imagen y aplicando filtros para simular la red.
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L11/Images/intro-01.png)
 
-Esta es la práctica que realizó [Ana Poveda García](https://github.com/anapgh) en el curso 2019-2020. 
+Si quieres ver en qué consisten estos filtros de imagen, puedes echar un vistazo a la práctica que realizó [Ana Poveda García](https://github.com/anapgh) en el curso 2019-2020. 
 
 La puedes [probar desde este enlace](https://anapgh.github.io/2019-2020-CSAAI-Practicas/P5/filtro.html)
 
-## Enunciado de la Práctica 4 (ESPECIFICACIONES)
+Vamos a utilizar algunos de los conocimientos de la práctica de Ana, pero NO es la práctica que vamos a hacer este año.
+
+Para saber qué vamos a hacer este año, por favor, sigue leyendo.
+
+## Enunciado de la Práctica 5 (ESPECIFICACIONES)
 
 Diseñar una aplicación en javascript en el navegador que muestra **una imagen**, la original. 
 
