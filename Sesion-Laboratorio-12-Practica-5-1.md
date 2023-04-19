@@ -135,6 +135,14 @@ python -m http.server --bind 127.0.0.1 8000
 
 y la URL será esta:  http://127.0.0.1:8000
 
+
+### Para parar el servidor
+
+Utiliza el siguiente comando para parar el servidor en el terminal
+```
+CTRL + C
+```
+
 ## Ejemplo 1: Copiando una imagen al canvas
 
 Manipularemos la imagen que esté situada sobre el canvas. 
