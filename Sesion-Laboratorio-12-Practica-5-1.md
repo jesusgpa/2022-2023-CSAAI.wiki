@@ -68,7 +68,7 @@ Y el retardo en cada nodo que podrá ser un número comprendido entre 1ms y 5ms.
 
 Con estos dos valores obtendremos un valor de retardo medio que nos servirá para actualizar nuestra simulación.
 
-![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/master/L12/Images/sim-net-01.png)
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L12/Images/sim-net-01.png)
 
 <!-- 
 Diseñar una aplicación en javascript en el navegador que muestra **una imagen**, la original. 
