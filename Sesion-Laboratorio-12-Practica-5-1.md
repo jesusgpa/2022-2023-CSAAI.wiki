@@ -80,19 +80,6 @@ Deberás **indicar explícitamente** las **mejoras** que has introducido.
 
 La aplicación deberá estar accesible desde la URL: **https://TU-USUARIO-GITHUB.github.io/2020-2021-CSAAI-Practicas/P4/**.
 
-### Mejoras
-
-Una vez que cumplas las especificaciones, se deja a tu **creatividad** la inclusión de mejoras adicionales en la práctica. 
-
-Da **rienda suelta a tu imaginación** e implementa las que quieras.
-
-Estas son **algunas propuestas**:
-
-* Aplicación de los filtros a **diferentes imágenes**. Tener en una parte dos o más imágenes iniciales. El filtro se aplicará a la imagen que esté seleccionada (y sólo a ella)
-* Filtro adicional: **Imagen especular**. Dar la vuelta a la imagen, horizontalmente.
-* Filtro adicional: **Imagen boca abajo**.
-* Filtro adicional: Añadir **ruido**. Sumar o restar valores pequeños generados aleatoriamente para cada uno de los píxeles. De esta forma, cada pixel varía aleatoriamente (y ligeramente) sus valores.
-
 ## Manipulación de imágenes y seguridad
 
 Para **manipular imágenes** desde nuestros programas javascript utilizaremos el **Canvas**. 
