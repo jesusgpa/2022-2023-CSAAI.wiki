@@ -555,7 +555,7 @@ Lo que era negro lo sigue siendo (el negro no tiene componente roja).
 
 Haremos un **filtro** usando el **deslizador** para variar el **umbral de color rojo**. 
 
-Los deslizadores los vimos en [la Sesión 7 de Teoría](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-7-HTML-Parte-2#deslizadores)
+Los deslizadores los vimos en [la Sesión 7 de Teoría](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-7-HTML-Parte-2#deslizadores)
 
 Todos aquellos píxeles cuyo nivel de rojo esté por **encima del umbral**, se limitarán al valor de este umbral. 
 
