@@ -52,6 +52,25 @@ Para saber qué vamos a hacer este año, por favor, sigue leyendo.
 
 ## Enunciado de la Práctica 5 (ESPECIFICACIONES)
 
+Diseñar una aplicación en javascript que simula el envío de paquetes a través de internet.
+
+Vamos a implementar una simulación muy básica.
+
+La idea es simular el envío de una imagen a través de internet de un emisor a un receptor.
+
+Para eso tendrá que atravesar la red y por eso sufrirá un determinado retardo.
+
+Asumiremos que el retardo es constante durante toda la transmisión.
+
+Que el retardo va a depender de el número de nodos a atravesar que será un número comprendido entre 3 y 8.
+
+Y el retardo en cada nodo que podrá ser un número comprendido entre 1ms y 5ms.
+
+Con estos dos valores obtendremos un valor de retardo medio que nos servirá para actualizar nuestra simulación.
+
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/master/L12/sim-net-01.png)
+
+<!-- 
 Diseñar una aplicación en javascript en el navegador que muestra **una imagen**, la original. 
 
 A esta imagen se le aplicará un filtro, que se seleccionará entre **dos filtros** disponibles y se generará una **segunda imagen** con el resultado.  
@@ -79,6 +98,8 @@ Deberás incluir en el fichero **README.md** de la práctica 4 un **manual de us
 Deberás **indicar explícitamente** las **mejoras** que has introducido.
 
 La aplicación deberá estar accesible desde la URL: **https://TU-USUARIO-GITHUB.github.io/2020-2021-CSAAI-Practicas/P4/**.
+
+-->
 
 ## Manipulación de imágenes y seguridad
 
