@@ -238,8 +238,8 @@ El paquete perdido se **reconstruye**. Existen **dos modalidades**:
 
 * Las técnicas de corrección de los errores sólo valen para pérdidas puntuales de paquetes.
 * Si las pérdidas son persistentes, por ejemplo por congestión, hay que recurrir a técnicas de reducción de la tasa de envío (pérdida de calidad).
-  * **Codificadores adaptativos**. Coeficientes de Fourier.
-  * **Algoritmos de adaptación** de tasa de envío: midel RTT y la probabilida de pérdida y ajustan el caudal.
+  * **Codificadores adaptativos**. [Coeficientes de Fourier](https://es.wikipedia.org/wiki/Serie_de_Fourier).
+  * **Algoritmos de adaptación** de tasa de envío: mid el [RTT](https://es.wikipedia.org/wiki/Tiempo_de_ida_y_vuelta) y la probabilidad de pérdida y ajustan el caudal.
 
 ## Descargas
 
