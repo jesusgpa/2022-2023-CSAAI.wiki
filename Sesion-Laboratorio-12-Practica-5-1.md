@@ -721,6 +721,10 @@ Luego hay que asignar este valor a los tres canales (para que todos tengan el mi
 
 ## Prototipo Simulador de red
 
+En el documento html situamos los elementos que vamos a utilizar, varias imágenes, algunas ocultas otras no.
+
+El canvas para la simulación, y el deslizador para los controles.
+
 ```html
 <!DOCTYPE html>
 <html>
@@ -747,6 +751,8 @@ Luego hay que asignar este valor a los tres canales (para que todos tengan el mi
 </body>
 </html>
 ```
+Con el css le damos color al fondo, y ocultamos las imágenes que no utilizamos de partida.
+
 ```css
 body {
     background-color: grey;
@@ -760,6 +766,9 @@ body {
   display: none;
 }
 ```
+En javascript es donde tenemos la lógica de la aplicación, al pulsar el botón de enviar simulamos la transmisión de paquetes.
+
+Yo he simulado el envío de la imagen línea a línea horizontal, pero hay más posibilidades.
 
 ```js
 console.log("Montando la red...")
