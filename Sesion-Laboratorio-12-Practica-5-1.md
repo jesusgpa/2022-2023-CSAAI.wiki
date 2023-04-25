@@ -921,6 +921,7 @@ const sendImage = () => {
 console.log("Red preparada...");
 ```
 
+Para modelar la congestión de la red, puedes utilizar una función para obtener el delay de cada nodo en función del número de nodos y el retardo en cada nodo.
 
 
 ## ¡A practicar!
