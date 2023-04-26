@@ -197,7 +197,7 @@ Añade estilo y los últimos retoques. Implementa mejoras opcionalmente
 
 ## Resumen de tareas a realizar
 
-- [ ] Haz el Ejemplo 1 de esta sesión, y asegúrate de comprenderlo bien
+- [ ] Haremos en clase el ejercicio de esta sesión y veremos como funciona
 <!--
 - [ ] Has los ejercicios 1 - 5
 -->
