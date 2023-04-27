@@ -96,6 +96,7 @@ En esta **animación** se muestra el funcionamiento:
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Ej-01.css">
     <script src="Ej-01.js" defer></script>
     <title>Ejemplo 1</title>
 </head>
@@ -104,10 +105,10 @@ En esta **animación** se muestra el funcionamiento:
     <p></p>
     <video id="video1"></video>
     <p></p>
-    <input type="button" value="Video 1" id="btn_video1">
-    <input type="button" value="Test" id="btn_test">
+    <input type="button" class="btn" value="Video 1" id="btn_video1">
+    <input type="button" class="btn" value="Test" id="btn_test">
     <p></p>
-    <input type="button" value="Fuentes ON" id="btn_src_on">
+    <input type="button" class="btn" value="Fuentes ON" id="btn_src_on">
 </body>
 </html>
 ```
@@ -167,6 +168,24 @@ btn_video1.onclick = () => {
     directo.play();
     directo.poster=null;
 };
+```
+
+* **Fichero css** (Ej-01.css)
+
+```css
+.btn {
+    background: #282A3A;
+    color: #FFF;
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: 0;
+    cursor: pointer;
+    font-size: 18pt;
+}
+
+video {
+    cursor: pointer;
+}
 ```
 
 ## ¡A practicar!
