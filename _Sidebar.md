@@ -48,6 +48,8 @@
 
 * [L12: Simulando la red](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-12-Practica-5-1)
 * [L13: Realizador de TV](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-13-Practica-6-1)
+* L14: Laboratorio / Tutorías
+* L15: T-REX RUNNER
 
 <!--
 * [L11: Manipulación de imágenes](https://github.com/jesusgpa/2021-2022-CSAAI/wiki/Sesion-Laboratorio-11-Practica-4-1)
