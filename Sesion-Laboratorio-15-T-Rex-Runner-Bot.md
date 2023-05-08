@@ -10,6 +10,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [T-Rex Runner Bot](#T-Rex-Runner-Bot)
 * [T-Rex Runner al estilo CSAAI](#T-Rex-Runner-al-estilo-CSAAI)
+* [Esto ya lo hemos vivido](#Esto-ya-lo-hemos-vivido)
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -161,7 +162,7 @@ Los principales cambios fueron, por un lado añadir la etiqueta:
 <!DOCTYPE html>
 ```
 
-Para evitar problemas a la hora de interpretar y procesar el fichero html [W3 <!DOCTYPE html>](https://www.w3.org/QA/Tips/Doctype.html.es).
+Para evitar problemas a la hora de interpretar y procesar el fichero html [W3 Doctype](https://www.w3.org/QA/Tips/Doctype.html.es).
 
 Y además saqué los estilos a su fichero correspondiente *trex.css*.
 
@@ -214,8 +215,26 @@ Y además saqué los estilos a su fichero correspondiente *trex.css*.
 
 Y subí la carga de los ficheros al principio que indicando la carga diferida con *defer*.
 
+Puedes encontrar los scripts en este enlace:
+
+[CSAAI T-Rex Runner Bot javascript](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L15/Assets/scripts.zip)
+
+Y no te olvides de descargar las imágenes:
+
+[CSAAI T-Rex Runner Bot images](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L15/Assets/img.zip)
+
+¿Quieres un favicon de regalo?
+
+[CSAAI T-Rex Runner Bot favicon URJC](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L15/Assets/favicon.ico)
+
+
+Con todo reorganizado, ahora la cabecera de nuestro documento html tiene que tener esta pinta:
+
 ```html
-<html >
+<!DOCTYPE html>
+<!-- Cortesía de chirag64: https://github.com/chirag64/t-rex-runner-bot -->
+<!-- Cortesía de wayou: https://github.com/wayou/t-rex-runner -->
+<html>
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0,
@@ -230,6 +249,15 @@ Y enseguida comprendí por qué el código estaba así.
 Me salto un error de seguridad, no puedo alterar el css por seguridad.
 
 Después de unos segundos de confusión, me acordé de que esto ya lo habíamos vivido.
+
+
+## Esto ya lo hemos vivido
+
+Es una frase que me encanta utilizar.
+
+Lo primero porque tiene un efecto tranquilizador, para tu equipo de trabajo, para tu jefe, para tu cliente.
+
+Y lo segundo, porque te da tiempo para recordar qué hiciste para solucionar el problema y cómo se puede aplicar a esta nueva situación.
 
 
 
