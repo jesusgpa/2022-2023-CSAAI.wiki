@@ -33,7 +33,7 @@ Y si quieres que siga corriendo, tienes que darle a la barra espaciadora o a la 
 
 ## T-Rex Runner Bot
 
-![Descargar T-Rex Runner Bot](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L15/Assets/t-rex-runner-bot-gh-pages.zip)
+[Descargar T-Rex Runner Bot](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L15/Assets/t-rex-runner-bot-gh-pages.zip)
 
 ## Hasta pronto
 
