@@ -155,6 +155,84 @@ Lo primero el html.
 </html>
 ```
 
+Los principales cambios fueron, por un lado añadir la etiqueta:
+
+```html
+<!DOCTYPE html>
+```
+
+Para evitar problemas a la hora de interpretar y procesar el fichero html [W3 <!DOCTYPE html>](https://www.w3.org/QA/Tips/Doctype.html.es).
+
+Y además saqué los estilos a su fichero correspondiente *trex.css*.
+
+```css
+#offline-resources{
+    display: none;
+}
+.runner-container {
+  height: 150px;              
+  overflow: hidden;
+  position: absolute;
+  top: 25px;
+  width: 44px;
+  z-index: 2;
+}
+.controller {
+  background: rgba(247,247,247, .1);
+  height: 100vh;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100vw;
+  z-index: 1;
+}
+#options {
+  position: absolute;
+  top: 250px;
+  left: 50px;
+  display: flex;
+  align-items: center;
+  z-index: 5;
+}
+#options > span {
+  margin-left: 10px;
+  margin-right: 50px;
+}
+#botStatus {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+#buttons {
+  position: absolute;
+  top: 250px;
+  right: 50px;
+  display: flex;
+  align-items: center;
+}
+```
+
+Y subí la carga de los ficheros al principio que indicando la carga diferida con *defer*.
+
+```html
+<html >
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0,
+        maximum-scale=1.0, user-scalable=no">
+        <link rel="stylesheet" href="trex.css">
+        <script src="scripts/runner.js" defer></script>
+        <script src="scripts/bot.js" defer></script> 
+```
+
+Y enseguida comprendí por qué el código estaba así.
+
+Me salto un error de seguridad, no puedo alterar el css por seguridad.
+
+Después de unos segundos de confusión, me acordé de que esto ya lo habíamos vivido.
+
+
+
 
 [Sesión Laboratorio 12: Práctica 5-1](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-12-Practica-5-1)
 
