@@ -31,6 +31,24 @@ Y si quieres que siga corriendo, tienes que darle a la barra espaciadora o a la 
 
 ![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L15/Images/intro-trex-02.png)
 
+Es un juego tan simple como adictivo.
+
+Desde que mi hijo lo descubrió no para de pedirme que le deje jugar una partida.
+
+La verdad que viene bien para hacer un descanso, el de sus deberes, y yo de mi trabajo.
+
+Pero claro, tengo que desconectar el ordenador del wifi, y eso no siempre es posible.
+
+
+Por eso se me ocurrió buscar una versión para jugar mientras estamos conectados.
+
+
+Y si además estaba hecho con javascript mejor que mejor.
+
+
+La sorpresa fue que había un montón de versiones, pero una me llamó la atención sobre el resto...
+
+
 ## T-Rex Runner Bot
 
 [Descargar T-Rex Runner Bot](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L15/Assets/t-rex-runner-bot-gh-pages.zip)
