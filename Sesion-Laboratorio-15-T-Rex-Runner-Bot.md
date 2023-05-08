@@ -53,6 +53,9 @@ La sorpresa fue que había un montón de versiones, pero una me llamó la atenci
 
 [Descargar T-Rex Runner Bot](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L15/Assets/t-rex-runner-bot-gh-pages.zip)
 
+
+[Sesión Laboratorio 12: Práctica 5-1](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-12-Practica-5-1)
+
 ## Hasta pronto
 
 Matilde y yo os animamos a seguir aprendiendo a lo bestia.
