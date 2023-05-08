@@ -260,21 +260,74 @@ Lo primero porque tiene un efecto tranquilizador, para tu equipo de trabajo, par
 Y lo segundo, porque te da tiempo para recordar qué hiciste para solucionar el problema y cómo se puede aplicar a esta nueva situación.
 
 
+Por suerte lo vimos hace poco, cuando estábamos trabajando con los filtros ¿Os acordáis?
 
+Es esta sesión.
 
 [Sesión Laboratorio 12: Práctica 5-1](https://github.com/jesusgpa/2022-2023-CSAAI/wiki/Sesion-Laboratorio-12-Practica-5-1)
 
 
-O si lo prefieres te puedes descargar el juego original en este enlace:
+Y lo que aprendimos es que podemos levantar un servidor para trabajar en local.
+
+Desde la carpeta donde tenemos nuestros **ficheros html** y **js**. 
+
+Utilizamos el **servidor** que viene integrado con en uno de los **módulos de python**. 
+
+Esto es lo que hay que escribir en el **terminal** para poner en marcha el servidor:
+
+```
+python3 -m http.server
+```
+
+Y para acceder a la aplicación visitamos la URL: `http://0.0.0.0:8000/`
+
+
+Veras a nuestro dino preparado para correr.
+
+
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L15/Images/t-rex-bot-ala-csaai.png)
+
+
+Si pulsas la barra espaciadora el juego comienza:
+
+
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L15/Images/matilde-on-run.png)
+
+
+Y si pones en marcha el Bot, verás como el Dino salta solo sorteando todos los obstáculos como una gacela.
+
+
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L15/Images/matilde-on-bot.png)
+
+
+Ahora ya tienes otra opción para hacer un descanso de los libros y las prácticas.
+
+
+Pero ponte una alarma porque se te puede ir de las manos.
+
+
+Aunque yo siempre te recomiendo el estilo CSAAI.
+
+
+Si quieres te puedes descargar el juego original en este enlace:
 
 [Descargar T-Rex Runner Bot](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L15/Assets/t-rex-runner-bot-gh-pages.zip)
 
+
 ## Hasta pronto
 
-Matilde y yo os animamos a seguir aprendiendo a lo bestia.
+Esta es Matilde, mi T-Rex, aunque no lo parezca es muy cariñosa.
+
+Siempre me acompaña a cualquier trabajo, y aunque a veces es un poco protectora, normalmente no hay incidentes graves.
+
+Lo que más le gusta es recordarme lo siguiente:
+
+*"Make your dreams come true or I will eat you."*
 
 ![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L15/Images/t-rex.jpeg)
 
+
+Matilde y yo nos despedimos con un hasta siempre, y os animamos a seguir aprendiendo a lo bestia.
 
 # Autor
 
