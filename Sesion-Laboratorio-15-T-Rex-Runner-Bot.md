@@ -8,7 +8,7 @@
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
-* [](#)  
+* [T-Rex Runner Bot](#T-Rex-Runner-Bot)  
 * [Autores](#autores)
 * [Licencia](#licencia)
 * [Enlaces](#enlaces)
@@ -17,10 +17,23 @@
 
 Seguro que os ha pasado eso de quedaros sin conexión mientras estás navegando por internet.
 
+Entonces nos aparece un dinosaurio, un T-Rex.
+
+Hasta aquí todo bien.
+
 ![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L15/Images/intro-trex-01.png)
+
+Pero hay algo más, y seguro que también lo sabes.
+
+Al pulsar la barra espaciadora el T-Rex se pone a correr como loco por el desierto.
+
+Y si quieres que siga corriendo, tienes que darle a la barra espaciadora o a la flecha de cursor arriba, para saltar los obstáculos.
 
 ![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L15/Images/intro-trex-02.png)
 
+## T-Rex Runner Bot
+
+![](https://github.com/jesusgpa/2022-2023-CSAAI/raw/main/L15/Assets/t-rex-runner-bot-gh-pages.zip)
 
 ## Hasta pronto
 
@@ -40,6 +53,7 @@ Matilde y yo os animamos a seguir aprendiendo a lo bestia.
 # Licencia
 ![](https://github.com/jesusgpa/2021-2022-CSAAI/blob/23bff53c666de0459fbda1577471627c595e996c/Portada/attribution-share-alike-creative-commons-license.png)
 # Enlaces
-* [T-Rex Bot por cortesía de:](https://github.com/chirag64/t-rex-runner-bot )
+* [T-Rex Bot por cortesía de:](https://github.com/chirag64/t-rex-runner-bot)
+* [T-Rex Google offline game por cortesía de:](https://github.com/wayou/t-rex-runner)
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
 * [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
