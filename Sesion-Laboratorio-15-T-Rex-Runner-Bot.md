@@ -95,7 +95,7 @@ Así que me puse manos a la obra.
 
 Lo primero el html.
 
-```hml
+```html
 <!DOCTYPE html>
 <!-- Cortesía de chirag64: https://github.com/chirag64/t-rex-runner-bot -->
 <!-- Cortesía de wayou: https://github.com/wayou/t-rex-runner -->
