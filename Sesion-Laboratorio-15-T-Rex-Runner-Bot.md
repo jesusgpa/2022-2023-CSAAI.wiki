@@ -320,7 +320,8 @@ Esta es Matilde, mi T-Rex, aunque no lo parezca es muy cariñosa.
 
 Siempre me acompaña a cualquier trabajo, y aunque a veces es un poco protectora, normalmente no hay incidentes graves.
 
-Lo que más le gusta es recordarme lo siguiente:
+
+Eso sí, lo que más le gusta a Matilde es recordarme lo siguiente:
 
 *"Make your dreams come true or I will eat you."*
 
@@ -328,6 +329,14 @@ Lo que más le gusta es recordarme lo siguiente:
 
 
 Matilde y yo nos despedimos con un hasta siempre, y os animamos a seguir aprendiendo a lo bestia.
+
+
+
+Para los que quieran seguir conectados nos vemos aquí en [LinkedIn](https://www.linkedin.com/in/jesus-parrado-alameda/)
+
+
+Y siempre a un correo de distancia en *jesus.parrado@urjc.es*.
+
 
 # Autor
 
