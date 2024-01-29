@@ -185,11 +185,11 @@ Cuando subamos el **hola_mundo2.html** veremos que esto se soluciona
 
 ## Herramientas para desarrolladores en el navegador
 
-Los **navegadores** no sólo nos permiten ver las páginas web, sino que vienen con muchísimas **herramientas** integradas para los **desarrolladores** (¡¡nosotros ahora somos desarrollodres web!!)
+Los **navegadores** no sólo nos permiten ver las páginas web, sino que vienen con muchísimas **herramientas** integradas para los **desarrolladores** (¡¡nosotros ahora somos desarrolladores web!!)
 
 ### Viendo el código html de las páginas
 
-Abrimos la página del hola mundo en el navegador y al pulsar el **botón derecho** vermos que hay una **opción** que pone **View Page Source**
+Abrimos la página del hola mundo en el navegador y al pulsar el **botón derecho** veremos que hay una **opción** que pone **View Page Source**
 
 ![](https://github.com/myTeachingURJC/2020-2021-CSAAI/raw/main/L02/devel-01.png)
 
