@@ -377,7 +377,7 @@ Se almacena en el interior del objeto y se usa cada vez que se llama al **métod
 console.log("Ejecutando JS...");
 
 //-- Crear objeto gui, con los elementos de la interfaz gráfica
-//-- Al tenerlo agrupado podemos pasarlo como parámetro o asignárselo
+//-- Al tenerlo agrupado podemos pasarlo como parámetro o asignarlo
 //-- a otro objeto
 const gui = {
 
@@ -393,7 +393,7 @@ const gui = {
 }
 
 //-- Constructor del objeto contador
-//-- Se le pasa como parametro su display
+//-- Se le pasa como parámetro su display
 function counter(display)
 {
   this.valor = 0;
@@ -634,7 +634,7 @@ const gui = {
     reset : document.getElementById("reset")
 }
 
-console.log("Ejecuitando JS...");
+console.log("Ejecutando JS...");
 
 //-- Definir un objeto cronómetro
 const crono = new Crono(gui.display);
@@ -696,7 +696,7 @@ Este es un ejemplo de **funcionamiento**:
 
 Los arrays nos permiten **agrupar** elementos heterogéneos, y **enumerarlos**. 
 
-A diferencia de otros lenguajes, los elementos almacenados en un array pueden ser **cualquier objeto javascript**: una cadena, una función, un objecto...
+A diferencia de otros lenguajes, los elementos almacenados en un array pueden ser **cualquier objeto javascript**: una cadena, una función, un objeto...
 
 Este es un ejemplo de **array de cadenas**:
 
@@ -818,7 +818,7 @@ function digito(value)
 
 for (let boton of botones) {
 
-  //-- Establecer la funcion de llamada del boton i
+  //-- Establecer la función de llamada del botón i
   //-- El parámetro ev.target contiene el boton
   //-- que ha recibido el click
   boton.onclick = (ev) => {
