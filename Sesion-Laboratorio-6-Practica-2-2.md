@@ -4,7 +4,7 @@
 * **Fecha**: Jueves, 2 de Marzo de 2023
 * **Objetivos de la sesión**:
   * Practicar con ejemplos
-  * Implementar una calculadora "cutre"
+  * Implementar una calculadora básica
   * Aprenderemos a utilizar una máquina de estados para implementar la calculadora y otras aplicaciones
 
 ## Contenido
